@@ -4,3 +4,6 @@ Status: Draft persona with approved C1 foundation. Female, internationally respe
 
 ## Approved Q36–37
 Remains ideologically independent throughout the story, even after reluctantly choosing formal alignment with Forge solely to avert total economic collapse. Regrets the choice; does not embrace Forge's ideology. Earlier negotiations and efforts to preserve sovereignty; exact terms, timeline and subsequent decisions TBD. Former student increasingly holds her accountable. Office, name, fate, detailed biography and visual design pending C2.
+
+## Q64–78 policy dilemmas
+Brazil's historical monetary recovery informs her resistance to surrendering currency sovereignty. Corporate credits, voting rights and economically weighted suffrage, protected zones, proprietary administrative systems, healthcare and food/water access present conflicting obligations to sovereignty and welfare. Exact decisions and outcomes TBD beyond approved reluctant Forge alignment. See [sovereignty](../world/corporate-sovereignty.md).

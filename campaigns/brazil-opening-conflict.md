@@ -13,3 +13,6 @@ Brazilian journalist returns to homeland; CHR-008 was her university professor a
 
 ## Economic and civilian storytelling (Q53, Q60–63)
 Journalist's middle-class family reflects historical economic recovery and later erosion of generational security. Recurring civilians reveal displacement, discouraged jobseekers, underemployment, claims eligibility/exhaustion and declining participation alongside official reports. Public relief/basic income initially helps, then fiscal deterioration encourages corporate financing and conditional access; household ownership erodes. See [economic model](../world/economic-model.md). Exact regional data, program terms and dates TBD. Journalist reports independently; no interaction with either player Commander.
+
+## Q64–81 candidate contextual layers
+Currency/credit dependency, protected economic zones, fiscal pressure, corporate voting rights, independent farmers, food/water/medical access and population displacement may inform the Brazil arc as appropriate to timeline. Preserve Brazilian agency and competence; no assumption that all later-stage technologies or institutions already exist at first playable conflict. Specific missions and political mechanics TBD. See [essential services](../world/essential-services.md).

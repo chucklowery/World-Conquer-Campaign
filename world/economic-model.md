@@ -28,3 +28,6 @@ Subscriptions initially affordable/convenient. Household distress erodes ability
 
 ## Publication controls
 Every numeric report references ledger period/geography, definition, source, revision and approved status. Maintain underlying values distinct from claimed/reported figures; require reason and evidence for discrepancy. No unsupported assertion of fraud. Corporate valuations and GDP not interchangeable; nominal vs real and stock vs flow labeled. Cross-check both campaigns and human stories. Do not infer implementation mechanics from narrative indicators.
+
+## Q64–81 extensions
+Track national currency purchasing power, corporate credit usage/restrictions, faction monetary systems, organizational voting weights vs citizen share, ownership and service access, independent and protected production, displacement and regional habitability. Distinguish financial stocks from flows, real benefits from conditional access, factual measurements from claims. No numerical values or voting formula approved. See [corporate sovereignty](corporate-sovereignty.md) and [essential services](essential-services.md).

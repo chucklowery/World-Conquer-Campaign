@@ -13,3 +13,6 @@ Approved Q53, Q60–63. Secondary layer across both campaigns, primarily journal
 | Community organizer | Infrastructure | Voluntary rebuilding |
 
 Journalist's own parents are approved middle-class Brazilian family whose security arose from historical recovery; deterioration demonstrates loss of generational progress. Specific family members, locations, outcomes and dates TBD. Scientist's loving family and journalist's extended-family relationship are approved; no blame for his eventual death. [Economic model](../world/economic-model.md).
+
+## Q73–81 recurring civilian layers
+Proposed recurring students/teachers, families losing medical access, Brazilian independent farming families, water-scarce communities, displaced households and cooperative communities. Show concrete benefits first, then loss of choice and unequal access; preserve local agency, disagreements and resilience. No named cast or outcomes locked. See [essential services](../world/essential-services.md) and [independent communities](../organizations/independent-communities.md).

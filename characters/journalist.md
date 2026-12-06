@@ -18,3 +18,6 @@ Informed optimism: admiration for extraordinary individuals evolves into faith i
 
 ## Hard separation rule Q56
 Neither player Commander EVER meets, communicates with (directly or indirectly), interviews, assists at her request, collaborates with or interacts with the journalist. No mission assignment, embedded military encounter or contact. Only witnesses her broadcasts/recorded media. She may interview other named characters, including the supreme commander and Forge founder, who are not the player Commanders. No exceptions without explicit owner revision.
+
+## Q64–81 story coverage
+Document currency/ownership changes, corporate suffrage, automated decisions, loss of independent scientific and educational access, healthcare, food, water, habitability, displacement and surveillance. Preserve authenticated archive and context amid competing narratives; acknowledge uncertainty rather than invent truth. Informed optimism finds concrete expression in independent communities. Q56 remains absolute: no interaction of any kind with either player Commander. See [independent communities](../organizations/independent-communities.md).

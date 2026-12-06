@@ -5,3 +5,6 @@ Approved: decades-old environmental-restoration theory unlocked by small breakth
 Proposed lifecycle effects: cultivation alters atmospheric chemistry; harvesting disrupts habitat; refining produces particulates; energy use produces disruptive emissions; waste retains contaminants. Exact physics, conservation constraints, safe thresholds and visual properties TBD. Candidate applications: energy, transport, computation, manufacturing, medicine, agriculture and defense; start conventional and progressively unlock only validated technologies.
 
 Allegory: stopping is technically possible; competitive dependency prevents collective restraint. See C1-Q02–08 and Q30.
+
+## Q69–77 applications and accountability
+Crystal-enabled advances initially benefit medicine, agriculture, freshwater and habitability; industrial lifecycle harm creates dependency on the technologies that protect against it. Military uses progress from humanitarian/logistical and defensive support to offensive applications. AI accelerates research before proprietary dependence impairs verification; independent scientist retains commitment to open science. Exact mechanisms remain TBD. See [technology transition](technology-transition.md) and [essential services](essential-services.md).
