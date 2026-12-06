@@ -6,3 +6,6 @@ Full C2 persona, voice, relationships and design references pending.
 
 ## Q39–40
 Genuine collective security and humanitarian intervention gradually give way to corporate dependency, emergency authority and institutional consolidation. Rival executives pressure council; commander's loyalty and conscience conflict. Exact orders and reactions TBD.
+
+## Q86–108: institutional loyalty and conscience
+Initially supports international enforcement and relief. Controversial domestic orders, competing authorities and fragmented military loyalties make his eventual allegiance a difficult moral decision. Confronts lawful orders versus constitutional principles, public support versus meaningful liberty, and increasingly security-oriented justice and citizenship. Former colleagues may align differently. Exact defections and events remain TBD. See [social fragmentation](../world/social-and-institutional-fragmentation.md).

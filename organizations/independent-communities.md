@@ -8,3 +8,6 @@ Diverse organic local communities experiment with voluntary cooperation, shared 
 
 ## Production and continuity
 Preserve genuine early benefits, distinct faction motivations, ordinary people's agency and a single canonical timeline. Specific scenes and mission opportunities are proposals pending C2–C4 approvals and engine feasibility; never treat them as implemented. Q56: no direct or indirect interaction between journalist and player Commanders. See [Campaign Bible](../world/campaign-bible.md).
+
+## Q82–108: adaptation and alternatives
+Communities demonstrate localized restoration, adaptation, distributed ownership, meaningful lives beyond employment, cultural memory, nonviolent cooperation and accessible local governance. Some economic reforms can succeed locally despite global coordination failure. They remain heterogeneous, imperfect, resource-limited and not a unified military faction. Rights and dignity need not depend on productivity or institutional membership. See [social fragmentation](../world/social-and-institutional-fragmentation.md).

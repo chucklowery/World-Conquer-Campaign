@@ -4,3 +4,6 @@ Status: Draft persona with approved C1 foundation. Leads CORP-002, eventually al
 
 ## Approved Q40, Q42
 Sam Altman-inspired original fictional entrepreneur, scientific visionary who believes technological innovation can solve the problems it creates. Proposed persona: persuasive optimistic leader, fears restraint lets rivals gain dominance; increases lattice quality, density and yield. Independent scientist advocates restraint; executive advocates innovation. Consortium partner becomes Aster rival. No claims about Altman's actual motives or conduct. Name, origin and detailed design pending C2.
+
+## Q85–104: technological optimism and accountability
+Genuine early innovation gives way to belief that future discoveries can repair previous consequences; metrics and scientific accomplishments increasingly mediate his understanding of suffering. Competitive pressures and proprietary resources distort original commitments without absolving accountability. See [leadership culture](../corporations/leadership-and-institutional-culture.md).
