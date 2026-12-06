@@ -1,5 +1,6 @@
 # Brazilian economist turned political leader (CHR-008)
 
-Status: Draft persona with approved C1 foundation. Female, internationally respected Brazilian economist with institutional memory of historical economic recoveries. Early journalist interviews establish credibility and humanity. Reluctantly enters political leadership as fictional capital crisis deepens; nationalization and hard decisions to preserve sovereignty, independence and dignity. Not incompetent; Brazil has agency. Office, name, fate, relationships and visual design TBD.
+Status: Draft persona with approved C1 foundation. Female, internationally respected Brazilian economist with institutional memory of historical economic recoveries. Former university professor, mentor and close friend of CHR-004; recurring early interviews establish credibility and humanity. Reluctantly enters political leadership as fictional capital crisis deepens; nationalization and difficult decisions to preserve sovereignty, independence and dignity. Not incompetent; Brazil has agency.
 
-Full C2 persona, voice, relationships and design references pending.
+## Approved Q36–37
+Remains ideologically independent throughout the story, even after reluctantly choosing formal alignment with Forge solely to avert total economic collapse. Regrets the choice; does not embrace Forge's ideology. Earlier negotiations and efforts to preserve sovereignty; exact terms, timeline and subsequent decisions TBD. Former student increasingly holds her accountable. Office, name, fate, detailed biography and visual design pending C2.

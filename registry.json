@@ -174,6 +174,49 @@
         "CHR-003",
         "CHR-004"
       ]
+    },
+    {
+      "id": "ORG-001",
+      "type": "organization",
+      "path": "corporations/consortium.md",
+      "status": "Draft",
+      "references": [
+        "CHR-001",
+        "CHR-002",
+        "CHR-005",
+        "CHR-006",
+        "CHR-007",
+        "DOC-001"
+      ]
+    },
+    {
+      "id": "DOC-001",
+      "type": "narrative-artifact",
+      "path": "corporations/humanitarian-charter.md",
+      "status": "Draft",
+      "references": [
+        "ORG-001",
+        "CHR-002",
+        "CHR-005",
+        "CHR-006",
+        "CHR-007"
+      ]
+    },
+    {
+      "id": "CIN-ARCH-001",
+      "type": "cinematic",
+      "path": "cinematics/consortium-archive.md",
+      "status": "Draft",
+      "references": [
+        "ORG-001",
+        "DOC-001",
+        "CHR-001",
+        "CHR-002",
+        "CHR-004",
+        "CHR-005",
+        "CHR-006",
+        "CHR-007"
+      ]
     }
   ]
 }

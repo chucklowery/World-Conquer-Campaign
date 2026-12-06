@@ -1,4 +1,4 @@
-# C1 — World-building Q&A (01–34)
+# C1 — World-building Q&A (01–45)
 
 C1 decision record: owner approvals in the 2026-12-05 design Q&A. This is a faithful decision summary, not a verbatim transcript. Suggested specifics not approved remain Draft/TBD; later decisions supersede earlier contradictory suggestions.
 
@@ -137,6 +137,78 @@ C1 decision record: owner approvals in the 2026-12-05 design Q&A. This is a fait
 ## C1-Q34 — Brazil principal character?
 
 **Answer / approved direction:** Female internationally respected economist turned reluctant political leader; early interviews with journalist; seeks sovereignty, independence and dignity; faces nationalization and other difficult decisions. Name, office, details and fate TBD.
+
+## C1-Q35 — Should the journalist be Brazilian, making the first conflict personally significant?
+
+**Owner answer (verbatim):** Yes, move forward with that recommendation.
+
+**Approved direction and context:** Female Brazilian journalist achieves international recognition via English-language interviews, returns to homeland during crisis. Personal connection deepens investigative transition. Remains independent; hometown, family, dates TBD.
+
+## C1-Q36 — Should the economist be the journalist's former university professor, mentor and close friend?
+
+**Owner answer (verbatim):** Yes, move forward with that recommendation.
+
+**Approved direction and context:** Former professor/student relationship becomes close personal friendship. Mentor fosters curiosity about economics, institutions and society; recurring early interviews. Later journalist holds mentor accountable as political leader, preserving affection and independent judgment.
+
+## C1-Q37 — Should the economist remain ideologically independent while making political compromises?
+
+**Owner answer (verbatim):** I would like her to stay independent for the duration of the story, but I would like her to eventually join the side of Forge, reluctantly and regretting that decision, but being forced into it by economic circumstances, only choosing that direction instead of total economic collapse of her country.
+
+**Approved direction and context:** Ideological independence endures even after formal alignment with Forge. Regrets alliance, accepts solely to avert Brazil's total economic collapse; sovereignty and welfare remain her principles. Exact timing, terms, internal opposition and consequences TBD.
+
+## C1-Q38 — Should Forge begin as an economic savior and gradually become authoritarian?
+
+**Owner answer (verbatim):** Yes, move forward with that recommendation.
+
+**Approved direction and context:** Genuine relief and reconstruction restore services, employment and infrastructure; commercial integration becomes economic dependency, restrictive political concessions, consolidated authority and eventual coercion/military expansion. Early Forge missions genuinely help people, later similar capabilities become tools of domination. Exact mission order TBD.
+
+## C1-Q39 — Should Aster begin as genuine collective security and gradually become compromised by corporate influence, intervention and institutional power?
+
+**Owner answer (verbatim):** That is an excellent suggestion. Move forward with that recommendation.
+
+**Approved direction and context:** Initially preserves international cooperation, democratic institutions and security. Genuine humanitarian intervention, corporate dependencies, conditional support, emergency authority and institutional consolidation gradually compromise founding principles. Commander confronts institutional loyalty versus conscience.
+
+## C1-Q40 — Should Aster's three executives begin as cooperative partners with distinct philosophies, then become rivals?
+
+**Owner answer (verbatim):** Yes, move forward with this recommendation.
+
+**Approved direction and context:** Harvesting: industrial pragmatist prioritizing production, employment and growth. Materials: scientific visionary believing innovation can solve its harms. Energy: commercial strategist prioritizing profit, influence and dominance. Cooperation erodes through competition for contracts, research, resources and council influence. Proposed gameplay contributions: harvesting efficiency, material quality/yields, energy conversion.
+
+## C1-Q41 — What background should the harvesting executive have?
+
+**Owner answer (verbatim):** Yes, I would like to model that character around Jensen Huang. So not industrial background, but a very poor working-class background and a history of gaining economic and social power through gathering wealth.
+
+**Approved direction and context:** Original self-made tech entrepreneur from severe working-class poverty, explicitly not former industrial worker. Wealth is route to economic/social mobility and later influence. Controls means of large-scale cultivation and harvest; proposed engineering education and security-to-power arc. Fictional traits not assertions about Huang.
+
+## C1-Q42 — Who should inspire the materials executive?
+
+**Owner answer (verbatim):** Sam altman
+
+**Approved direction and context:** Sam Altman-inspired original technology visionary; approved Q40 belief in innovation solving innovation's problems. Proposed articulate entrepreneur fears restraint lets rivals dominate; develops material quality, density and yield. Scientist advocates restraint, executive innovation. Fictional traits not assertions about Altman.
+
+## C1-Q43 — Who should inspire the energy executive?
+
+**Owner answer (verbatim):** Move forward with the recommendation but also base the character on Dario Amodei
+
+**Approved direction and context:** Original fictional composite inspired by Dario Amodei, John D. Rockefeller and J. P. Morgan. Scientifically informed commercial strategist controlling energy conversion/storage/distribution and capital. Proposed research-scientist entrepreneur advocates responsible control but increasingly confuses corporate dominance with good governance. Fictional traits not claims about inspirations.
+
+## C1-Q44 — Should all four executives start in a cooperative international consortium that eventually fractures?
+
+**Owner answer (verbatim):** Move forward with that recommendation.
+
+**Approved direction and context:** After open breakthrough, professional acquaintances collaborate in international consortium to scale crystal for humanitarian and environmental goals. Four complementary capabilities; scientist advises independently. Wealth, commercial competition, IP, pricing, access, ethics and political differences fracture cooperation; three eventually Aster, fourth Forge. Proposed early journalist group interview with all four and scientist, revisited later.
+
+## C1-Q45 — Should the consortium publicly adopt a comprehensive humanitarian charter whose principles are gradually compromised?
+
+**Owner answer (verbatim):** Yes, move forward with that recommendation.
+
+**Approved direction and context:** All four sincerely sign charter: equitable access across nations, environmental protection/biodiversity, transparency and independent oversight, sovereignty, opposition to military exploitation, human welfare before profit. Compromises emerge through choices individually considered justified; not initial deception. Recurring narrative artifact, archival signing/interviews; exact wording, name, date, violations and scenes TBD.
+
+## C1-Q45 supplemental — Interview style
+
+**Owner instruction (verbatim):** Also base the journalist interview style on Steven Bartlett and kayla scanlon
+
+**Approved direction:** Steven Bartlett and Kyla Scanlon-inspired approach combining intimate long-form personal/entrepreneurial conversations, thoughtful follow-ups, accessible economic explanations and human consequences. Original fictional voice, questions, appearance and format; no impersonation, copied scripts or implied endorsement. See [interview direction](../production/interview-direction.md).
 
 ## Open decisions
 Exact dates, scientific chemistry, economics parameters, national alignments, corporate names, character names/visuals, slogans, scene text, mission sequence, tech unlocks, final outcomes and licensing remain TBD. Continue one question at a time; record owner approval.

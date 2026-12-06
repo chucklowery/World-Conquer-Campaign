@@ -1,0 +1,5 @@
+# Journalist interview direction
+
+Approved C1-Q45 supplemental: Steven Bartlett and Kyla Scanlon as high-level creative inspirations. Original Brazilian journalist CHR-004 evolves from internationally recognized English-language interviewer to investigative reporter and documentary chronicler. Former professor and mentor CHR-008 inspires economic curiosity.
+
+Combine intimate long-form conversations about histories, ambition, values and motivations with accessible explanations of capital flows, indicators, incentives, household consequences and political power. Listen, allow pauses, ask concrete thoughtful follow-ups; preserve warmth and independence. As stakes rise, test claims with documents, independent evidence and civilian experiences. Distinguish fact, inference and contested claims. Draft evolution: informal curiosity, group consortium interview, personal field reporting in Brazil, rigorous investigative documentary. Original dialogue, voice, cadence, appearance and branding; no impersonation, copied scripts or implied affiliation. Exact platform, scripts, languages and format TBD.
