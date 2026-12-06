@@ -14,3 +14,5 @@ C1 roles reserved; full C2 personas and designs remain Draft. Names are delibera
 - CHR-010 — [Forge player Commander](forge-player.md)
 
 The first three principal characters worked together in humanitarian relief; journalist knows them through early interviews. Maintain shared history and relationships without inventing unapproved events.
+
+Q35–45: CHR-004 Brazilian; CHR-008 her former professor, mentor and close friend, eventually reluctant Forge ally while ideologically independent. CHR-005–007 distinct philosophies and high-level real-world creative inspirations, not claims about those people. All four executives participate in [consortium](../corporations/consortium.md).
