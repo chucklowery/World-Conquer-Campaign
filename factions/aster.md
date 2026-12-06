@@ -4,3 +4,5 @@ Approved: governing council with supreme military commander, American veteran/pa
 
 ## Expansion arc (Q39–40)
 Genuine collective security, international cooperation, democratic institutions and humanitarian protection → corporate partnership and dependency → conditional support → emergency authority → institutional consolidation and corruption. Military interventions increasingly overlap with corporate interests; three executives compete for influence. Commander faces loyalty versus conscience. Council makeup, specific policies, timing, missions and outcomes TBD. Not inherently virtuous or evil.
+
+Q62–63 proposed implementation of approved economic arc: institutionally administered relief and basic income initially help; governments increasingly depend on corporate financing and conditional support. Corporate acquisition/essential service access erodes household autonomy. Exact systems, conditions, dates and gameplay TBD; no implication relief itself is inherently harmful.
