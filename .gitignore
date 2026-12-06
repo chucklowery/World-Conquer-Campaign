@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+.DS_Store
+build/
+exports/
+*.mp4
+*.mov
+*.wav

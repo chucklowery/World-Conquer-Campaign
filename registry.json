@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "artifacts": [
+    {
+      "id": "FAC-AST",
+      "type": "faction",
+      "path": "factions/aster.md",
+      "status": "Draft",
+      "references": []
+    },
+    {
+      "id": "FAC-FRG",
+      "type": "faction",
+      "path": "factions/forge.md",
+      "status": "Draft",
+      "references": []
+    },
+    {
+      "id": "CHR-001",
+      "type": "character",
+      "path": "characters/scientist.md",
+      "status": "Draft",
+      "references": []
+    },
+    {
+      "id": "CHR-002",
+      "type": "character",
+      "path": "characters/forge-leader.md",
+      "status": "Draft",
+      "references": []
+    },
+    {
+      "id": "CHR-003",
+      "type": "character",
+      "path": "characters/aster-commander.md",
+      "status": "Draft",
+      "references": []
+    },
+    {
+      "id": "CHR-004",
+      "type": "character",
+      "path": "characters/journalist.md",
+      "status": "Draft",
+      "references": []
+    },
+    {
+      "id": "CHR-005",
+      "type": "character",
+      "path": "characters/harvesting-executive.md",
+      "status": "Draft",
+      "references": []
+    },
+    {
+      "id": "CHR-006",
+      "type": "character",
+      "path": "characters/materials-executive.md",
+      "status": "Draft",
+      "references": []
+    },
+    {
+      "id": "CHR-007",
+      "type": "character",
+      "path": "characters/energy-executive.md",
+      "status": "Draft",
+      "references": []
+    },
+    {
+      "id": "CHR-008",
+      "type": "character",
+      "path": "characters/brazil-economist.md",
+      "status": "Draft",
+      "references": []
+    },
+    {
+      "id": "CHR-009",
+      "type": "character",
+      "path": "characters/aster-player.md",
+      "status": "Draft",
+      "references": []
+    },
+    {
+      "id": "CHR-010",
+      "type": "character",
+      "path": "characters/forge-player.md",
+      "status": "Draft",
+      "references": []
+    },
+    {
+      "id": "CAM-AST-001",
+      "type": "campaign",
+      "path": "campaigns/aster/campaign.md",
+      "status": "Draft",
+      "references": [
+        "FAC-AST",
+        "AST-001",
+        "AST-002",
+        "AST-003"
+      ]
+    },
+    {
+      "id": "AST-001",
+      "type": "mission",
+      "path": "campaigns/aster/missions/AST-001/mission.md",
+      "status": "Draft",
+      "references": [
+        "CAM-AST-001"
+      ]
+    },
+    {
+      "id": "AST-002",
+      "type": "mission",
+      "path": "campaigns/aster/missions/AST-002/mission.md",
+      "status": "Draft",
+      "references": [
+        "CAM-AST-001"
+      ]
+    },
+    {
+      "id": "AST-003",
+      "type": "mission",
+      "path": "campaigns/aster/missions/AST-003/mission.md",
+      "status": "Draft",
+      "references": [
+        "CAM-AST-001"
+      ]
+    },
+    {
+      "id": "CAM-FRG-001",
+      "type": "campaign",
+      "path": "campaigns/forge/campaign.md",
+      "status": "Draft",
+      "references": [
+        "FAC-FRG",
+        "FRG-001",
+        "FRG-002",
+        "FRG-003"
+      ]
+    },
+    {
+      "id": "FRG-001",
+      "type": "mission",
+      "path": "campaigns/forge/missions/FRG-001/mission.md",
+      "status": "Draft",
+      "references": [
+        "CAM-FRG-001"
+      ]
+    },
+    {
+      "id": "FRG-002",
+      "type": "mission",
+      "path": "campaigns/forge/missions/FRG-002/mission.md",
+      "status": "Draft",
+      "references": [
+        "CAM-FRG-001"
+      ]
+    },
+    {
+      "id": "FRG-003",
+      "type": "mission",
+      "path": "campaigns/forge/missions/FRG-003/mission.md",
+      "status": "Draft",
+      "references": [
+        "CAM-FRG-001"
+      ]
+    },
+    {
+      "id": "CIN-OPEN-001",
+      "type": "cinematic",
+      "path": "cinematics/opening-montage.md",
+      "status": "Draft",
+      "references": [
+        "CHR-001",
+        "CHR-002",
+        "CHR-003",
+        "CHR-004"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# Historical foundation
+
+2026 is the fictional divergence point. Ground opening montage in researched contemporary world, not predictions or assertions that real people caused fictional events. International institutions, US, China, Russia, Iran, Brazil and other nations are recognizable; future alignments and leaders are fictional. Existing international tensions, US retreat from selected commitments in the fictional timeline, and corporate capital concentration create a chain of regional conflicts. See [timeline](timeline.md) and [Brazil historical sources](brazil-history.md). Research actual dates and facts before writing news clips; separate real archive from invented broadcast footage.

@@ -1,0 +1,13 @@
+{
+  "id": "TBD",
+  "campaign_id": "TBD",
+  "status": "Draft",
+  "event_id": null,
+  "objectives": [],
+  "starting_conditions": null,
+  "triggers": [],
+  "victory": null,
+  "defeat": null,
+  "cinematics": [],
+  "requirements": []
+}

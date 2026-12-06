@@ -1,0 +1,5 @@
+# Shared opening montage — treatment
+
+Approved format: chronological documentary/news montage beginning in ordinary recognizable 2026 Earth and ending at the first military briefing. Draft beat list (not final script): ordinary world; scientific breakthrough; humanitarian collaboration; corporate rise; economic divide; political fragmentation; founder's public rejections; scientific warning; Brazilian localized conflict; direct-to-camera Commander briefing.
+
+Journalist provides primary connective narration; early informal interviews, archival footage, scientific announcement and corporate presentations contrast with later reports. Do not reveal later deaths, full catastrophe or final Forge transformation. No copied existing game footage or scripts. Visuals, dialogue IDs, durations, shots, caption and audio production remain TBD.

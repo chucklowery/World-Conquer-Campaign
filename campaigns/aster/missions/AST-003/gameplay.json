@@ -1,0 +1,13 @@
+{
+  "id": "AST-003",
+  "campaign_id": "CAM-AST-001",
+  "status": "Draft",
+  "event_id": null,
+  "objectives": [],
+  "starting_conditions": null,
+  "triggers": [],
+  "victory": null,
+  "defeat": null,
+  "cinematics": [],
+  "requirements": []
+}

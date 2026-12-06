@@ -1,0 +1,3 @@
+# Geography and ecological zones
+
+Earth with real geography at opening; Brazil first theater. Unequal ecological harm and adaptation is approved. Candidate environments: protected wealthy cities, corporate territories, rural and agricultural areas, industrial devastation, storms, transformed ecosystems, refugee communities and preserved nature. Candidate Brazil settings: Amazon, industrial cities, coastal logistics, Brasília, farmland; specific sites not selected. Atmospheric impacts may cross borders. No uncontrolled crystal spread. Mission maps must remain plausible and progressively transformed.

@@ -1,5 +1,7 @@
 # World Conquer Campaign
 
-Creative source of truth for the [World Conquer RTS](https://github.com/chucklowery/World-Conquer). This repository governs original worldbuilding, character development, cinematic scripts, mission design and production handoff.
+Creative source of truth for the [World Conquer RTS](https://github.com/chucklowery/World-Conquer). Original narrative, characters, cinematics, storyboards and mission design requirements; the game repository owns engine/runtime implementation.
 
-C0 establishes the framework; C1 records approved worldbuilding decisions. The story uses a single canonical timeline and independent faction campaigns. All future geopolitical events are fictional.
+Start with [AGENTS](AGENTS.md), [roadmap](ROADMAP.md), [Campaign Bible](world/campaign-bible.md), [C1 Q&A](decisions/C1-world-building-qa.md), [timeline](world/timeline.md), [Brazil opening conflict](campaigns/brazil-opening-conflict.md) and [character index](characters/README.md). [Integration contract](integration/game-contract.md) and [source baseline](integration/source-baseline.md) guide game handoff. [Templates](templates/README.md) govern new artifacts.
+
+C0 bootstrap and C1 decisions Q01–34 recorded; C1 remains open for owner review and further questions. No generated media or final scripts yet. All post-baseline geopolitics are fictional. Run `python3 tools/validate.py` before PRs.

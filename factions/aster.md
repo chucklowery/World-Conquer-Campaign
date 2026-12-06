@@ -1,0 +1,3 @@
+# Aster Expedition (FAC-AST)
+
+Approved: governing council with supreme military commander, American veteran/patriot/reluctant officer. Three aligned specialized corporations; clean conventional, straightforward operations. Collective authority creates political and commercial tensions. Faction not inherently virtuous; its operations can contribute to escalation. Proposed emphasis on regulated development and collective security; council membership TBD. Game visual direction teal, light/mobile, beacon/sun-sail; gameplay asymmetry is provisional. See [commander](../characters/aster-commander.md) and [game faction reference](https://github.com/chucklowery/World-Conquer/blob/vanilla/docs/browser/R05_ORIGINAL_FACTIONS.md).

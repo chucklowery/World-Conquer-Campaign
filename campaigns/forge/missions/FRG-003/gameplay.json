@@ -1,0 +1,13 @@
+{
+  "id": "FRG-003",
+  "campaign_id": "CAM-FRG-001",
+  "status": "Draft",
+  "event_id": null,
+  "objectives": [],
+  "starting_conditions": null,
+  "triggers": [],
+  "victory": null,
+  "defeat": null,
+  "cinematics": [],
+  "requirements": []
+}

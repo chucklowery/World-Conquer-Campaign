@@ -1,0 +1,3 @@
+# Game baseline
+
+Companion: https://github.com/chucklowery/World-Conquer ; default branch vanilla. [Authoritative roadmap](https://github.com/chucklowery/World-Conquer/blob/vanilla/docs/ROADMAP.md) targets M7 campaign three missions per faction, three total minimum, engine triggers and team types, one mechanic and briefing per mission; automated completion of missions 1–3 and player gate at least 2/3 complete mission 1 unaided. [Original factions](https://github.com/chucklowery/World-Conquer/blob/vanilla/docs/browser/R05_ORIGINAL_FACTIONS.md) art direction; proposed mechanics not fixed. Engine VanillaTD/browser original data pack. No game code changed. Reverify at handoff.

@@ -1,0 +1,5 @@
+# Game director contract
+
+Campaign owns creative intent; game repo owns implementation. Each mission packet must specify canonical date/event, narrative purpose, pre/post state, map/environment, primary/secondary objectives, initial roster/resources, AI teams, trigger conditions, victory/defeat/retry, technology availability, cinematic triggers, captions and player control handoff, assets, dependencies, and testable requirement IDs. Prefer existing engine triggers, team types, scenario and rules INI; mark capability gaps and link game issues with evidence. Do not invent support.
+
+C1 proposals requiring game review: slow technology gates; crystal yield improvements from corporate research; separate selectable campaigns with shared timeline; optional chronological mode; shared/reusable videos, direct briefings, captions and skip/retry behavior; environmental effects, civilian scenarios, narrative state and reputation presentation. No forced morality mechanics. No change to game repository authorized. Browser budgets, runtime media formats, packaging and playback need design/verification. Initial six M7 slots do not limit episodic narrative scope.
