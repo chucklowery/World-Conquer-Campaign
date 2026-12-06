@@ -27,3 +27,6 @@ Preserve genuine early benefits, distinct faction motivations, ordinary people's
 
 ## Q96 owner amendment: material deprivation
 Earlier access-based service models do not imply general comfort. Middle and lower classes materially impoverish as economic structures erode; show food insecurity, overcrowding, untreated illness, utility interruptions, reduced mobility and depleted resources, including among aid recipients. Protected elites/specialists may retain privileges, with regional variation. See [collective-action economics](collective-action-economics.md).
+
+## Q109–111: proximity, protection and access
+Families outside protected territories may be unable to access nearby food, water, medical services or shelter due to mobility and residency restrictions. Political violence and institutional responses can intensify deprivation. Civilian protection and humanitarian relief remain meaningful regardless of institutional affiliation. See [social fragmentation](social-and-institutional-fragmentation.md).

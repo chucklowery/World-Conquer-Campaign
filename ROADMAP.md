@@ -1,6 +1,6 @@
 # Campaign roadmap
 
-Separate C milestones complement M7. C0 bootstrap files present; main CI passed at 064a135; branch protection verification pending. C1 owner decisions Q01–108 recorded; C1 review and remaining decisions open. No dates or fixed story scope committed.
+Separate C milestones complement M7. C0 bootstrap files present; main CI passed at e6351b1; branch protection verification pending. C1 owner decisions Q01–111 recorded; C1 review and remaining decisions open. No dates or fixed story scope committed.
 
 | Milestone | Deliverables / exit gate |
 |---|---|

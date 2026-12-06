@@ -35,3 +35,6 @@ Preserve genuine early benefits, distinct faction motivations, ordinary people's
 
 ## Q106–108: constrained consent, justice and citizenship
 Formal rights and nationality can persist while practical protection declines. Genuine public support and constrained concessions arise under material deprivation. Aster expands emergency authority under constitutional/international traditions; Forge develops contractual jurisdiction and algorithmic arbitration. Conditional affiliation, differentiated rights and membership loss produce displacement and functionally unprotected populations (not necessarily legally stateless). See [social fragmentation](social-and-institutional-fragmentation.md).
+
+## Q109–111: overlapping jurisdictions and emergency powers
+National boundaries persist alongside corporate, environmental and faction jurisdictions. Residency and movement increasingly depend on authorization or affiliation; proximity does not ensure access. Local grievances, some armed resistance and terrorism fuel genuine public demand for security; overbroad permanent restrictions deepen grievances. Aster emphasizes collective security, Forge infrastructure and economic stability. Declining enforcement of humanitarian law does not eliminate obligations. See [social fragmentation](social-and-institutional-fragmentation.md).

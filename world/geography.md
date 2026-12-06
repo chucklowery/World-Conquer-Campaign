@@ -1,3 +1,6 @@
 # Geography and ecological zones
 
 Earth with real geography at opening; Brazil first theater. Unequal ecological harm and adaptation is approved. Candidate environments: protected wealthy cities, corporate territories, rural and agricultural areas, industrial devastation, storms, transformed ecosystems, refugee communities and preserved nature. Candidate Brazil settings: Amazon, industrial cities, coastal logistics, Brasília, farmland; specific sites not selected. Atmospheric impacts may cross borders. No uncontrolled crystal spread. Mission maps must remain plausible and progressively transformed.
+
+## Q109: overlapping territorial authority
+Traditional national borders persist alongside corporate economic zones, protected environmental enclaves, faction-controlled jurisdictions and disputed territories. Mobility and residency increasingly depend on institutional permissions; cultural identity persists despite political control. Contested regions may contain peaceful communities, armed resistance or terrorist groups; do not generalize hostility to local or Indigenous populations. Potential settings include checkpoints, refugee settlements, protected cities and humanitarian corridors. Specific geography, layouts and mechanics remain TBD. See [social fragmentation](social-and-institutional-fragmentation.md).
