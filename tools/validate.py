@@ -26,7 +26,7 @@ for p in root.rglob("*.md"):
         if path and not (p.parent/path).exists(): errors.append(f"Broken link {p}: {link}")
 qa=(root/"decisions/C1-world-building-qa.md").read_text()
 questions=re.findall(r"^## C1-Q(\d\d) —",qa,re.M)
-if questions!=[f"{i:02}" for i in range(1,64)]: errors.append("C1 Q&A sequence incomplete")
+if questions!=[f"{i:02}" for i in range(1,82)]: errors.append("C1 Q&A sequence incomplete")
 for a in json.loads((root/"assets/provenance.json").read_text())["assets"]:
     if not all(a.get(k) for k in ("id","source","creator","permissions")): errors.append("Incomplete provenance")
 if errors:
