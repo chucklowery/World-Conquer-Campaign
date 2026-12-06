@@ -11,3 +11,6 @@ Preserve genuine early benefits, distinct faction motivations, ordinary people's
 
 ## Q82–108: adaptation and alternatives
 Communities demonstrate localized restoration, adaptation, distributed ownership, meaningful lives beyond employment, cultural memory, nonviolent cooperation and accessible local governance. Some economic reforms can succeed locally despite global coordination failure. They remain heterogeneous, imperfect, resource-limited and not a unified military faction. Rights and dignity need not depend on productivity or institutional membership. See [social fragmentation](../world/social-and-institutional-fragmentation.md).
+
+## Q109–111: cultural autonomy and humanitarian principles
+Communities preserve heritage and autonomy through voluntary cooperation, nonviolent advocacy and imperfect local governance. They are not a unified military faction and must not be conflated with armed resistance or terrorism. Reconciliation, accountable security and protection of civilians remain possible. See [social fragmentation](../world/social-and-institutional-fragmentation.md).

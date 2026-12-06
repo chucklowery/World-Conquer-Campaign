@@ -12,3 +12,6 @@ Aster inherits conventional national military forces, adopting corporate researc
 
 ## Q86–108 political evolution
 Collective regulatory enforcement initially genuine. Most conventional national forces join Aster amid divided constitutional, personal and humanitarian loyalties. National cultures endure. Security-based paternalism, constrained consent, emergency laws, weakened judicial independence and conditional practical citizenship gradually compromise institutional ideals. No fixed legal mechanics. See [social fragmentation](../world/social-and-institutional-fragmentation.md).
+
+## Q109–111: territorial security and humanitarian accountability
+Overlapping national, corporate, environmental and faction jurisdictions undermine mobility. Genuine attacks and local resistance lead Aster to invoke counterterrorism and collective security; overbroad emergency powers can deepen peaceful populations' grievances. Conventional military doctrine and international humanitarian commitments persist, but claimed exceptions and weakening independent accountability compromise conduct. Civilian protection and individual responsibility remain obligations. See [social fragmentation](../world/social-and-institutional-fragmentation.md).

@@ -9,3 +9,6 @@ Genuine early relief and economic reconstruction foster dependence, then concess
 
 ## Q86–108: failed coordination and paternalism
 Genuine regulatory and economic reform failures, cross-border displacement and humanitarian collapse reinforce his belief that existing institutions cannot solve collective-action problems. Uses corporate resources to provide real aid; constrained acceptance is interpreted as legitimacy, and aid increasingly becomes conditional. Isolation and reinforcing advisors contribute to his moral rationalization of coercion. Preserve original idealism and personal accountability. See [leadership culture](../corporations/leadership-and-institutional-culture.md).
+
+## Q109–111: local opposition and paternalism
+Increasingly frustrated when communities oppose institutions he believes improve material welfare; cultural identity and political autonomy cannot be replaced by material assistance. Genuine threats to populations and infrastructure reinforce his rationale for concentrated authority. Questions effectiveness and legitimacy of international enforcement, but remains accountable for choices. See [social fragmentation](../world/social-and-institutional-fragmentation.md).
