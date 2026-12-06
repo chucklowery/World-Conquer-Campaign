@@ -272,6 +272,55 @@
         "CHR-004",
         "CHR-008"
       ]
+    },
+    {
+      "id": "POL-001",
+      "type": "world-model",
+      "path": "world/corporate-sovereignty.md",
+      "status": "Draft",
+      "references": [
+        "ECO-001",
+        "FAC-AST",
+        "FAC-FRG",
+        "CHR-008",
+        "ORG-004"
+      ]
+    },
+    {
+      "id": "TEC-001",
+      "type": "world-model",
+      "path": "world/technology-transition.md",
+      "status": "Draft",
+      "references": [
+        "FAC-AST",
+        "FAC-FRG",
+        "DOC-001",
+        "CHR-001",
+        "CHR-006"
+      ]
+    },
+    {
+      "id": "SOC-001",
+      "type": "world-model",
+      "path": "world/essential-services.md",
+      "status": "Draft",
+      "references": [
+        "ECO-001",
+        "NAR-001",
+        "CHR-004",
+        "CHR-008"
+      ]
+    },
+    {
+      "id": "ORG-005",
+      "type": "organization",
+      "path": "organizations/independent-communities.md",
+      "status": "Draft",
+      "references": [
+        "NAR-001",
+        "ORG-004",
+        "SOC-001"
+      ]
     }
   ]
 }

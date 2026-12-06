@@ -13,3 +13,6 @@ Devoted husband, adult children and grandchildren; loving fulfilling family life
 
 ## Arc and safeguards
 Pre-discovery public credibility amplifies optimism; independent research and oversight give way to public caution, marginalization, emotional distress and complex mental-health struggles. Eventual late-series news report of death by suicide: no method, depiction, romanticization, inevitability, single-cause attribution or suggestion family failed him. Family and journalist's grief and resilience are human consequences; no implication that death was necessary to motivate others. Exact timing, name, appearance, family identities, foundation and full C2 design TBD.
+
+## Q69–73 scientific independence and militarization
+Warns about gradual normalization of military crystal use and human delegation of accountability. Corporate compute and proprietary experiments progressively exceed his foundation's capacity to independently reproduce claims; tension with materials executive reflects innovation versus scrutiny. His prior academic openness and public education contrast increasing institutional dependence. No single-cause explanation of eventual death. See [technology transition](../world/technology-transition.md).

@@ -1,4 +1,4 @@
-# C1 — World-building Q&A (01–63)
+# C1 — World-building Q&A (01–81)
 
 C1 decision record: owner approvals in the 2026-12-05 design Q&A. This is a faithful decision summary, not a verbatim transcript. Suggested specifics not approved remain Draft/TBD; later decisions supersede earlier contradictory suggestions.
 
@@ -318,5 +318,113 @@ C1 decision record: owner approvals in the 2026-12-05 design Q&A. This is a fait
 
 **Approved direction and context:** Subscription/access initially convenient and affordable; household distress, unemployment and eroded savings constrain ownership; corporations acquire distressed homes, businesses and infrastructure; dependency on corporate housing, transport, energy, healthcare and technology increases, potentially conditional. Journalist's parents illustrate loss of generational wealth. Technological abundance diverges from individual prosperity. Specific services, conditions, timelines and values TBD.
 
+## C1-Q64 — Should national currencies gradually weaken as corporate credits and competing faction monetary systems emerge?
+
+**Owner answer (verbatim):** Yes, please move forward with this recommendation
+
+**Approved direction and context:** National currencies weaken gradually; corporate credits initially offer convenience and reliable purchasing power inside corporate ecosystems. Assistance increasingly paid in credits, with restricted spending and dependencies. Eventual competing faction monetary systems: Aster institutional collective authority and resources; Forge corporate industrial and energy capacity. Brazil economist's memory of monetary recovery makes concessions of monetary sovereignty especially consequential. Names, backing mechanics, exchange arrangements and timing TBD.
+
+## C1-Q65 — Should democratic institutions persist formally while corporations gain direct political authority?
+
+**Owner answer (verbatim):** Yes, I would also like to add one extra dimension to that, where corporations influence the way democratic voting occurs, where they get to vote as well as the organization and not just individual citizens further giving more power to the organizations
+
+**Approved direction and context:** Corporate financing, lobbying, information and economic leverage increasingly capture formal democratic processes. Explicit owner addition: organizations themselves receive voting rights alongside individual citizens. Justified by economic contributions, employment and financing public services, diminishing relative citizen power. Not a claim about existing real voting law.
+
+## C1-Q66 — Should organizational voting evolve from one vote per corporation toward economically weighted voting?
+
+**Owner answer (verbatim):** Yes, move forward with that recommendation.
+
+**Approved direction and context:** One organization one vote initially; later weights reflect economic contribution, wealth, employment, production, infrastructure, taxes or capital. Individuals retain votes but their relative influence declines. Feedback wealth → political power → favorable policy → wealth. Track weight distribution, individual share and institutional representation in fictional ledger; formulas, legislation and adoption TBD.
+
+## C1-Q67 — Should special economic zones progressively evolve into corporate-controlled territories?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Initially legitimate investment and employment zones become industrial/research centers and communities with housing, healthcare, education, transit and security. Administrative, political and security autonomy grows into effective territorial sovereignty; overlapping claims drive disputes. Proposed environments: protected cities, research/production sites, deteriorating municipalities, displaced populations and independent rebuilding. Legal mechanics and borders TBD.
+
+## C1-Q68 — Would you like corporate security organizations to gradually evolve into independent military forces, with these forces eventually forming the military foundation of Forge?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Industrial protection of employees, research and infrastructure → expanded private security in corporate communities → private military organizations across borders → permanent corporate defense forces → industrial robotics and engineering integration → independent military sovereignty → Forge foundation. Aster inherits conventional national forces and institutional doctrine, adopts corporate research partnerships; Forge adapts industrial/commercial tech, entrepreneurial unconventional doctrine and vertically integrated engineering. Both progressively adopt crystal technology. Charter opposition erodes through exceptions; precise units and force structures TBD.
+
+## C1-Q69 — Would you like crystal's military applications to begin with noncombat and defensive technologies before gradually progressing into dedicated offensive weapons?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Humanitarian medical services/emergency power/disaster recovery → logistics, transport, communications, energy → engineering and automated support → defensive protection → dual-use adaptations → dedicated offensive weaponry → strategic dependency. Genuine early accomplishments; corporate announcements and faction briefings introduce capabilities, journalist documents consequences, scientist warns while executives cite competition/security. Player adopts gradually through ordinary play without morality choices or journalist judgment. Exact unlocks TBD.
+
+## C1-Q70 — Would you like military automation to progressively evolve from logistical assistance into autonomous combat and strategic decision-support systems, with Forge initially leading that technological transformation?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Industrial robotics → logistics/maintenance/supply → engineering/repair/reconnaissance → defensive automation → autonomous combat → strategic decision support → institutional dependence and accountability crisis. Forge leads via founder's robotics and industrial engineering; Aster adopts under competitive pressure from conventional human-centered doctrine. Both cite casualty reduction and effectiveness. Human leaders remain accountable; both player Commanders remain human. Specific autonomous units and mechanics TBD.
+
+## C1-Q71 — Would you like civilian governance to gradually transition from AI-assisted administration toward increasingly algorithm-dependent political and economic institutions?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Genuine early efficiency, accessibility and consistency → budgeting/resource allocation → eligibility for housing, healthcare, employment and aid → policy recommendations → loss of independent institutional expertise → deferral of responsibility and diminished appeal rights. Economist confronts service improvement versus sovereignty; journalist documents recurring civilians unable to contest automated decisions. Technology is not malicious; authority without accountability is the problem.
+
+## C1-Q72 — Would you like scientific research to gradually transition from open academic collaboration toward corporate-controlled, algorithm-dependent discovery?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Open academic research → AI-assisted discovery in medicine, energy, engineering and restoration → automated experimentation → corporate compute and infrastructure advantage → proprietary data and discoveries → independent reproducibility and verification decline → governments rely on claims they cannot verify. Scientist's independently funded foundation cannot match corporate resources; contrast materials executive's innovation with independent scrutiny. More knowledge, fewer independent means of verification.
+
+## C1-Q73 — Would you like education to progress from unprecedented accessibility through AI toward increasing corporate dependency and declining opportunities for independent social mobility?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Personalized affordable instruction genuinely opens opportunities → public institutions depend on corporate platforms/funding → corporate influence over curricula, qualifications and employment → educational pathways tied to corporate ecosystems → diminishing independent mobility despite access to knowledge. Connect harvesting executive's escape from poverty, journalist family mobility, economist's academic identity and scientist's open research; recurring students, teachers and families.
+
+## C1-Q74 — Would you like healthcare to follow this progression from extraordinary medical advancement toward corporate dependency and increasingly unequal access?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Medical advances in prevention, diagnosis, personalized treatment and difficult diseases → affordability/accessibility → proprietary infrastructure and intellectual property dependence → corporate acquisition/consolidation → conditional access through employment, membership, wealth and eventually political affiliation → protected populations receive advanced care while others struggle for basics. Families experience loss of access to treatments they know exist; access can motivate nations' reluctant faction alignment. No specific cures locked.
+
+## C1-Q75 — Would you like agriculture to follow this progression from technological abundance toward ecological vulnerability and corporate-controlled food production?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Productivity and affordability → automation and lower labor demand → atmospheric/biological deterioration threatens traditional farming → protected corporate growing environments → independent farm distress and consolidation → dependence and conditional food distribution. Recurring Brazilian farming families illustrate prosperity and displacement; contrast protected production with deteriorating landscapes; humanitarian distribution, strategic infrastructure and cooperative agriculture are proposed story/gameplay opportunities.
+
+## C1-Q76 — Would you like freshwater accessibility to follow this progression from technological abundance toward environmental vulnerability and corporate-controlled distribution?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Purification/desalination/distribution breakthroughs benefit water-scarce communities → environmental exploitation compromises traditional freshwater → proprietary treatment dependency → corporate consolidation of treatment and distribution → conditional access and regional inequality → independent communities seek to preserve access. Water infrastructure proposed for humanitarian operations, protection and territorial disputes; journalist shows benefits and subsequent loss of independence.
+
+## C1-Q77 — Would you like environmental protection and the habitability of communities to gradually become dependent on corporate-controlled technologies and infrastructure?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Restoration and affordable filtration/climate regulation → atmospheric deterioration → expensive building-level protection → wealthy protected neighborhoods → corporate cities dependent on controlled air, climate, agriculture and infrastructure → habitability inequality and survival dependency. Same technology contributes to damage and protects against it. Gradual visual evolution from recognizable contemporary landscapes to protected enclaves amid deteriorating ecosystems; exact protection systems and mechanisms TBD.
+
+## C1-Q78 — Would you like economic, environmental and political displacement to become a major recurring narrative theme throughout both campaigns?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Voluntary opportunity migration → joblessness/financial distress → uninhabitable regions → humanitarian assistance by both factions → protected corporate territories and conditional acceptance based on resources, economic usefulness and political affiliation → persecution-driven displacement → independent cooperative settlements. Recurring families retain agency; proposed mission environments include abandoned cities, refugee settlements, humanitarian corridors and protected territories.
+
+## C1-Q79 — Would you like surveillance to progress from beneficial personalization and public safety toward pervasive institutional monitoring and diminishing individual freedom, with Aster and Forge developing distinct justifications for their surveillance systems?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Personalization → integrated digital identity for essential services → data consolidation → government/corporate integration → predictive analysis → behavior-linked access and restrictions → self-censorship → institutional control. Aster cites collective security, public safety, stability and protection of democratic order; Forge cites efficiency, resource allocation, infrastructure security and economic interests. Both constrain freedom by distinct paths. Journalist and sources face increasing risks; she remains independent, not military/political actor.
+
+## C1-Q80 — Would you like information accessibility to progressively deteriorate into corporate-controlled media, competing faction narratives and widespread uncertainty about the authenticity of information?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** AI democratizes communication, translation, education and media creation, helping journalist build global audience → personalized information → synthetic media difficult to authenticate → corporate distribution consolidation → selective reporting, omissions and competing genuine interpretations → faction propaganda/historical revisionism → declining shared truth. Corporate announcements, briefings, independent scientific reports, journalist investigations, archived interviews and gameplay offer distinct perspectives of the same canonical event. No contradictory timelines; archives preserve prior statements, evidence and context. Journalist never interacts with player Commanders.
+
+## C1-Q81 — Would you like independent, decentralized communities to emerge throughout the world as a symbol of human resilience and an alternative to faction-controlled civilization, without becoming a unified third military faction?
+
+**Owner answer (verbatim creative approval; sync instruction omitted):** Yes, move forward with the recommendation.
+
+**Approved direction and context:** Diverse organic local communities experiment with voluntary cooperation, shared knowledge, distributed ownership, local governance, alternative exchange and essential services, including independent scientific networks. Not utopias: shortages, disagreements, technological limits and compromises. Not a unified third military faction. Human resilience counterbalances both factions; journalist's informed optimism shifts toward ordinary people working together; humanitarian stories and morally complex encounters possible in both campaigns. Names, locations, governance forms and specific encounters TBD.
+
 ## Open decisions
-Exact dates, scientific chemistry, economics parameters, national alignments, corporate names, character names/visuals, slogans, scene text, mission sequence, tech unlocks, final outcomes and licensing remain TBD. Continue one question at a time; record owner approval.
+Exact dates, scientific chemistry, monetary and voting formulas, corporate territorial boundaries, AI systems, sector-specific implementation, independent community identities, economics parameters, national alignments, corporate names, character names/visuals, slogans, scene text, mission sequence, tech unlocks, final outcomes and licensing remain TBD. Continue one question at a time; record owner approval.

@@ -1,3 +1,3 @@
 # Creative decisions
 
-[C1-Q01–63](C1-world-building-qa.md) records owner-approved decisions and open proposals. Later decisions supersede earlier conflicting proposals. Use stable decision IDs; record approval, source, rationale, affected artifacts and alternatives. Do not change canon silently.
+[C1-Q01–81](C1-world-building-qa.md) records owner-approved decisions and open proposals. Later decisions supersede earlier conflicting proposals. Use stable decision IDs; record approval, source, rationale, affected artifacts and alternatives. Do not change canon silently.
