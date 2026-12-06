@@ -321,6 +321,59 @@
         "ORG-004",
         "SOC-001"
       ]
+    },
+    {
+      "id": "ENV-001",
+      "type": "world-model",
+      "path": "world/environmental-progression.md",
+      "status": "Draft",
+      "references": [
+        "TEC-001",
+        "SOC-001",
+        "CHR-001",
+        "DOC-001"
+      ]
+    },
+    {
+      "id": "ECO-002",
+      "type": "world-model",
+      "path": "world/collective-action-economics.md",
+      "status": "Draft",
+      "references": [
+        "ECO-001",
+        "POL-001",
+        "SOC-001",
+        "CHR-008",
+        "NAR-001"
+      ]
+    },
+    {
+      "id": "POL-002",
+      "type": "world-model",
+      "path": "world/social-and-institutional-fragmentation.md",
+      "status": "Draft",
+      "references": [
+        "POL-001",
+        "FAC-AST",
+        "FAC-FRG",
+        "ORG-005",
+        "NAR-001"
+      ]
+    },
+    {
+      "id": "NAR-002",
+      "type": "narrative-layer",
+      "path": "corporations/leadership-and-institutional-culture.md",
+      "status": "Draft",
+      "references": [
+        "ORG-001",
+        "DOC-001",
+        "CHR-002",
+        "CHR-005",
+        "CHR-006",
+        "CHR-007",
+        "CHR-004"
+      ]
     }
   ]
 }

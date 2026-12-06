@@ -16,3 +16,6 @@ Pre-discovery public credibility amplifies optimism; independent research and ov
 
 ## Q69–73 scientific independence and militarization
 Warns about gradual normalization of military crystal use and human delegation of accountability. Corporate compute and proprietary experiments progressively exceed his foundation's capacity to independently reproduce claims; tension with materials executive reflects innovation versus scrutiny. His prior academic openness and public education contrast increasing institutional dependence. No single-cause explanation of eventual death. See [technology transition](../world/technology-transition.md).
+
+## Q82–106: uncertainty, restraint and human dignity
+Admits early errors, updates environmental models and warns of irreversible thresholds; participates in genuine regulation efforts and advocates evidence-based restraint while acknowledging costs of abrupt withdrawal. Maintains personal relationships despite fame; values liberation from labor for knowledge, creativity and relationships. No single-cause account of eventual death. See [environmental progression](../world/environmental-progression.md).

@@ -16,3 +16,6 @@ Journalist's middle-class family reflects historical economic recovery and later
 
 ## Q64–81 candidate contextual layers
 Currency/credit dependency, protected economic zones, fiscal pressure, corporate voting rights, independent farmers, food/water/medical access and population displacement may inform the Brazil arc as appropriate to timeline. Preserve Brazilian agency and competence; no assumption that all later-stage technologies or institutions already exist at first playable conflict. Specific missions and political mechanics TBD. See [essential services](../world/essential-services.md).
+
+## Q93–101 structural economic context
+Brazil's debt crisis follows linked domestic and cross-border demand, export, revenue and social-spending pressures; capable leaders attempt reforms and confront international coordination failures. Corporate financing and conditional aid create concessions; nationalization remains the first conflict catalyst. Middle/lower-class material poverty visibly worsens. The fictional US/India service-export shock is an international parallel, not a substitute for Brazil's own economic mechanisms. No specific figures or dates locked. See [collective-action economics](../world/collective-action-economics.md).

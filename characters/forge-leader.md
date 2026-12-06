@@ -6,3 +6,6 @@ Full C2 persona, voice, relationships and design references pending.
 
 ## Q37–38, Q44–45
 Genuine early relief and economic reconstruction foster dependence, then concessions and authoritarian power. Co-founds international consortium and sincerely signs humanitarian charter before fracture. Offers economic lifeline Brazil reluctantly accepts to avert total collapse. Specific terms and timing TBD.
+
+## Q86–108: failed coordination and paternalism
+Genuine regulatory and economic reform failures, cross-border displacement and humanitarian collapse reinforce his belief that existing institutions cannot solve collective-action problems. Uses corporate resources to provide real aid; constrained acceptance is interpreted as legitimacy, and aid increasingly becomes conditional. Isolation and reinforcing advisors contribute to his moral rationalization of coercion. Preserve original idealism and personal accountability. See [leadership culture](../corporations/leadership-and-institutional-culture.md).

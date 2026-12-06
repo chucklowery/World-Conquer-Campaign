@@ -32,3 +32,6 @@ AI democratizes communication, translation, education and media creation, helpin
 
 ## Production and continuity
 Preserve genuine early benefits, distinct faction motivations, ordinary people's agency and a single canonical timeline. Specific scenes and mission opportunities are proposals pending C2–C4 approvals and engine feasibility; never treat them as implemented. Q56: no direct or indirect interaction between journalist and player Commanders. See [Campaign Bible](../world/campaign-bible.md).
+
+## Q106–108: constrained consent, justice and citizenship
+Formal rights and nationality can persist while practical protection declines. Genuine public support and constrained concessions arise under material deprivation. Aster expands emergency authority under constitutional/international traditions; Forge develops contractual jurisdiction and algorithmic arbitration. Conditional affiliation, differentiated rights and membership loss produce displacement and functionally unprotected populations (not necessarily legally stateless). See [social fragmentation](social-and-institutional-fragmentation.md).

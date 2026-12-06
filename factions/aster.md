@@ -9,3 +9,6 @@ Q62–63 proposed implementation of approved economic arc: institutionally admin
 
 ## Q64–81 evolution
 Aster inherits conventional national military forces, adopting corporate research and automation under competitive pressure. Institutional collective authority underpins its eventual monetary system. Collective security, democratic order and stability justify increasing surveillance; conditional services, emergency authority and selective narratives erode autonomy. Human Commander remains accountable. See [sovereignty](../world/corporate-sovereignty.md) and [technology](../world/technology-transition.md).
+
+## Q86–108 political evolution
+Collective regulatory enforcement initially genuine. Most conventional national forces join Aster amid divided constitutional, personal and humanitarian loyalties. National cultures endure. Security-based paternalism, constrained consent, emergency laws, weakened judicial independence and conditional practical citizenship gradually compromise institutional ideals. No fixed legal mechanics. See [social fragmentation](../world/social-and-institutional-fragmentation.md).
