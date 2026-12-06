@@ -9,3 +9,6 @@ Q62–63 proposed implementation of approved economic arc: direct industrial and
 
 ## Q64–81 evolution
 Forge's military foundation evolves from corporate security, contractors, industrial engineering and robotics. Leads automation from logistics through autonomous combat and strategic assistance; human Commander remains accountable. Eventual monetary system supported by corporate industrial/energy capacity, mechanics TBD. Efficiency, resource allocation and infrastructure security justify surveillance and conditional services. Independent communities are not a third unified military faction. See [sovereignty](../world/corporate-sovereignty.md) and [technology](../world/technology-transition.md).
+
+## Q86–108 political evolution
+Founder sees failed international regulation and redistribution as evidence institutions cannot solve collective-action problems; this explains but does not excuse coercion. Corporate military foundation supplemented by some experienced conventional personnel. Reconstruction aid and economic security attract genuine support; contractual jurisdiction and conditional membership increasingly replace practical rights. National cultures endure. See [social fragmentation](../world/social-and-institutional-fragmentation.md).

@@ -8,3 +8,6 @@ Allegory: stopping is technically possible; competitive dependency prevents coll
 
 ## Q69–77 applications and accountability
 Crystal-enabled advances initially benefit medicine, agriculture, freshwater and habitability; industrial lifecycle harm creates dependency on the technologies that protect against it. Military uses progress from humanitarian/logistical and defensive support to offensive applications. AI accelerates research before proprietary dependence impairs verification; independent scientist retains commitment to open science. Exact mechanisms remain TBD. See [technology transition](technology-transition.md) and [essential services](essential-services.md).
+
+## Q82–86: environmental progression and reversibility
+See [environmental progression](environmental-progression.md). Seven overlapping regional stages from restoration to planetary crisis; damage increasingly irreversible but restoration, adaptation and survival remain possible. Mostly passive transformed biology initially, regionally hazardous later, subject to human exploitation. No uncontrolled crystal reproduction or monster-apocalypse. Genuine uncertainty gives way to evidence, institutional resistance and unexpected tipping points; scientist revises conclusions. Genuine international regulation fails under competitive pressure. Specific chemistry, organisms and thresholds remain TBD.

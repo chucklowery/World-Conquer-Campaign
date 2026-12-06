@@ -24,3 +24,6 @@ Voluntary opportunity migration → joblessness/financial distress → uninhabit
 
 ## Production and continuity
 Preserve genuine early benefits, distinct faction motivations, ordinary people's agency and a single canonical timeline. Specific scenes and mission opportunities are proposals pending C2–C4 approvals and engine feasibility; never treat them as implemented. Q56: no direct or indirect interaction between journalist and player Commanders. See [Campaign Bible](../world/campaign-bible.md).
+
+## Q96 owner amendment: material deprivation
+Earlier access-based service models do not imply general comfort. Middle and lower classes materially impoverish as economic structures erode; show food insecurity, overcrowding, untreated illness, utility interruptions, reduced mobility and depleted resources, including among aid recipients. Protected elites/specialists may retain privileges, with regional variation. See [collective-action economics](collective-action-economics.md).

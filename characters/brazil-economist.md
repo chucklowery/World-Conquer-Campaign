@@ -7,3 +7,6 @@ Remains ideologically independent throughout the story, even after reluctantly c
 
 ## Q64–78 policy dilemmas
 Brazil's historical monetary recovery informs her resistance to surrendering currency sovereignty. Corporate credits, voting rights and economically weighted suffrage, protected zones, proprietary administrative systems, healthcare and food/water access present conflicting obligations to sovereignty and welfare. Exact decisions and outcomes TBD beyond approved reluctant Forge alignment. See [sovereignty](../world/corporate-sovereignty.md).
+
+## Q93–108: economic and institutional arc
+Explains business automation prisoner's dilemma, divergence between productivity and material welfare, cross-border service-export and fiscal shocks (fictional US/India example), collapse of trade/aid and reform coordination. Proposes credible redistribution and regulation; partial successes, structural barriers, not incompetence. Sees middle/lower-class material impoverishment, loss of inheritance, judicial enforcement and practical citizenship. Remains Brazilian and ideologically independent despite reluctant Forge alignment. See [collective-action economics](../world/collective-action-economics.md).
