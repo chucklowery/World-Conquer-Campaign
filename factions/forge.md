@@ -12,3 +12,6 @@ Forge's military foundation evolves from corporate security, contractors, indust
 
 ## Q86–108 political evolution
 Founder sees failed international regulation and redistribution as evidence institutions cannot solve collective-action problems; this explains but does not excuse coercion. Corporate military foundation supplemented by some experienced conventional personnel. Reconstruction aid and economic security attract genuine support; contractual jurisdiction and conditional membership increasingly replace practical rights. National cultures endure. See [social fragmentation](../world/social-and-institutional-fragmentation.md).
+
+## Q109–111: territorial security and humanitarian accountability
+Corporate membership and resource eligibility increasingly govern residency and movement. Some local groups resist perceived loss of sovereignty and culture, including attacks against military forces and civilian travelers. Forge invokes infrastructure protection, economic stability and humanitarian necessity to expand authority. Corporate security standards and humanitarian commitments remain publicly recognized while independent enforcement weakens. Civilian protection and individual responsibility remain meaningful. See [social fragmentation](../world/social-and-institutional-fragmentation.md).

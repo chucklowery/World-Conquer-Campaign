@@ -6,3 +6,6 @@ Loyal core evolves into decentralized voluntary network of independent journalis
 
 ## Q79–81 information integrity
 Independent correspondents preserve recordings, source context and evidence while distribution and synthetic media complicate verification. Safety of sources and editorial rigor matter; uncertainty stays explicit. Communities embody hope, not an armed third faction; network remains journalistic, never directs or interacts with player Commanders. See [sovereignty](../world/corporate-sovereignty.md).
+
+## Q109–111: reporting across fragmented jurisdictions
+Correspondents increasingly sustain reporting where the journalist cannot travel. Preserve independent evidence of cultural grievances, political violence, institutional restrictions and civilian harm; distinguish documented facts from competing claims. Q56 bars all interaction with either player Commander. See [social fragmentation](../world/social-and-institutional-fragmentation.md).

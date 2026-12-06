@@ -10,3 +10,6 @@ Brazil's historical monetary recovery informs her resistance to surrendering cur
 
 ## Q93–108: economic and institutional arc
 Explains business automation prisoner's dilemma, divergence between productivity and material welfare, cross-border service-export and fiscal shocks (fictional US/India example), collapse of trade/aid and reform coordination. Proposes credible redistribution and regulation; partial successes, structural barriers, not incompetence. Sees middle/lower-class material impoverishment, loss of inheritance, judicial enforcement and practical citizenship. Remains Brazilian and ideologically independent despite reluctant Forge alignment. See [collective-action economics](../world/collective-action-economics.md).
+
+## Q109–111: Brazilian sovereignty and civilian protection
+Confronts mobility restrictions within Brazil and competing jurisdictions that undermine practical citizenship. Advocates for civilian protections amid corporate expansion, local cultural grievances and competing armed forces. Preserve ideological independence and Brazilian agency; no approved specific incidents or groups. See [social fragmentation](../world/social-and-institutional-fragmentation.md).

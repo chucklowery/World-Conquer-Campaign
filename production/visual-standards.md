@@ -4,3 +4,6 @@ Grounded recognizable Earth, slowly introduced crystal technology; documentary r
 
 ## Q82–96: ecological, cultural and material continuity
 Use seven regional environmental stages as a qualitative visual matrix: recognizable restored landscapes, industrial side effects, ecological disruption, altered biology, habitability crisis, protected enclaves and later planetary crisis. No generic monster apocalypse. Preserve recognizable regional cultural identity, architecture and languages. Show visible decline of middle/lower-class living standards, not merely abstract dependency; contrast recurring households with protected corporate facilities. Designs, references and exact thresholds remain draft. See [environmental progression](../world/environmental-progression.md).
+
+## Q109–111: contested territories
+Potential environments include overlapping jurisdictional markers, protected city boundaries, civilian settlements and humanitarian corridors. Cultural identities remain recognizable; avoid visual shorthand implying any ethnicity or local population is inherently violent. Prioritize civilian consequences and distinguish faction messaging from observed reality. Specific layouts, designs and mission mechanics remain draft. See [social fragmentation](../world/social-and-institutional-fragmentation.md).

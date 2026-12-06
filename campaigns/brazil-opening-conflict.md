@@ -19,3 +19,6 @@ Currency/credit dependency, protected economic zones, fiscal pressure, corporate
 
 ## Q93–101 structural economic context
 Brazil's debt crisis follows linked domestic and cross-border demand, export, revenue and social-spending pressures; capable leaders attempt reforms and confront international coordination failures. Corporate financing and conditional aid create concessions; nationalization remains the first conflict catalyst. Middle/lower-class material poverty visibly worsens. The fictional US/India service-export shock is an international parallel, not a substitute for Brazil's own economic mechanisms. No specific figures or dates locked. See [collective-action economics](../world/collective-action-economics.md).
+
+## Q109–111: contested sovereignty and civilian protections
+Potential later contextual layers include competing jurisdictions, restrictions within Brazil, cultural grievances, localized armed resistance and genuine security concerns. Distinguish peaceful dissent, armed conflict and attacks on civilians. Humanitarian protections remain meaningful as enforcement weakens. Do not presume later developments are already present in the first conflict or lock specific incidents, missions or groups. See [social fragmentation](../world/social-and-institutional-fragmentation.md).
