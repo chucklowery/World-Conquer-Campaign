@@ -1,6 +1,6 @@
-# C1 — World-building Q&A (01–81)
+# C1 — World-building Q&A (01–108)
 
-C1 decision record: owner approvals in the 2026-12-05 design Q&A. This is a faithful decision summary, not a verbatim transcript. Suggested specifics not approved remain Draft/TBD; later decisions supersede earlier contradictory suggestions.
+C1 decision record: owner approvals in the 2026-12-05–06 design Q&A. This is a faithful decision summary, not a verbatim transcript. Suggested specifics not approved remain Draft/TBD; later decisions supersede earlier contradictory suggestions.
 
 ## C1-Q01 — What kind of world?
 
@@ -425,6 +425,168 @@ C1 decision record: owner approvals in the 2026-12-05 design Q&A. This is a fait
 **Owner answer (verbatim creative approval; sync instruction omitted):** Yes, move forward with the recommendation.
 
 **Approved direction and context:** Diverse organic local communities experiment with voluntary cooperation, shared knowledge, distributed ownership, local governance, alternative exchange and essential services, including independent scientific networks. Not utopias: shortages, disagreements, technological limits and compromises. Not a unified third military faction. Human resilience counterbalances both factions; journalist's informed optimism shifts toward ordinary people working together; humanitarian stories and morally complex encounters possible in both campaigns. Names, locations, governance forms and specific encounters TBD.
+
+## C1-Q82 — Would you like to establish this seven-stage, regionally variable environmental deterioration model as the foundation for our world's physical transformation throughout the campaign?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Seven overlapping regional stages: (1) restoration, contaminant removal and recognizable healthy ecosystems; (2) industrial expansion, localized side effects; (3) ecological disruption of atmosphere, soil and biological cycles, haze and agricultural decline; (4) biological transformation of flora/fauna and biodiversity loss; (5) regional habitability crisis, protective equipment and abandoned communities; (6) environmental fragmentation, protected enclaves alongside degraded regions; (7) planetary crisis threatening long-term habitability. Region-specific exposure, geography, industrial intensity, ecological sensitivity and protective access determine progression; no uniform global clock. Crystal cultivation remains controllable, not parasitic; stopping exploitation may not immediately reverse accumulated damage. Visual references illustrative, not locked.
+
+## C1-Q83 — Would you like transformed biology to follow this progressive combination model — mostly passive at first, later hazardous in some regions, and eventually subject to human exploitation or weaponization?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Initially passive changes in growth, migration, reproduction and food chains; recognizable species develop unfamiliar traits; regional hazards (e.g. toxic vegetation, unusual atmospheric biological compounds and stressed wildlife) and rare extreme ecosystems. Corporations study transformed biology for medical/industrial applications and factions may exploit it militarily. No monster-apocalypse, inherently evil nature or uncontrolled crystal propagation. Species, mechanisms and gameplay remain TBD.
+
+## C1-Q84 — Would you like environmental damage to become progressively irreversible while preserving ecological restoration, adaptation and long-term human survival as possibilities throughout the series?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Stage 1 sustainable improvements; 2 most damage naturally reversible; 3 active intervention and reduced exploitation necessary; 4 some biological changes permanent; 5 substantial restoration resources; 6 some ecosystems permanently transformed; 7 complete restoration of original Earth may become impossible. Scientist warns of narrowing options; executives trust future fixes; governments prioritize immediate stability; independent communities demonstrate local restoration and adaptation. Survival and sustainable transformed ecosystems remain possible; no predetermined ending.
+
+## C1-Q85 — Would you like environmental understanding to follow this progression from genuine scientific uncertainty toward increasingly overwhelming evidence, institutional resistance and unexpected ecological tipping points?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Initial evidence supports real benefits; anomalies appear manageable; competing models and genuine disagreement; independent evidence accumulates; selective corporate reporting/resistance; unexpected tipping points and accelerated deterioration; eventual overwhelming evidence but insufficient coordinated action. Scientist openly admits mistakes, revises models and communicates uncertainty; journalist archives changing assessments. No infallible scientist or assumption that uncertainty itself is wrongdoing.
+
+## C1-Q86 — Would you like international regulation of crystal exploitation to follow this progression from sincere voluntary cooperation toward increasingly ambitious regulatory efforts that ultimately collapse under economic and geopolitical competition?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Sincere charter and independent oversight precede national restrictions, binding international negotiations, fear of competitive disadvantage, emergency/security exemptions, sanctions and trade confrontation, and breakdown as factions emerge. Scientist participates in negotiations, Aster commander supports collective enforcement, Forge founder becomes frustrated by institutional inability to act, economist balances restrictions with national survival, journalist records missed opportunities. Peaceful alternatives genuinely pursued; no fixed treaty names or dates.
+
+## C1-Q87 — Would you like diverse, competing grassroots political and environmental movements to emerge throughout the world, with their disagreements reflecting the genuine economic, humanitarian and ecological consequences of crystal dependency?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Organic plural movements: scientific advocacy, environmental reform, economic protection, crystal abolition, technological optimism and community independence. Workers, farmers and patients have different legitimate stakes. Polarization and institutional attempts to influence, absorb, discredit or suppress follow. Journalist observes independently, scientist advocates evidence-based restraint while recognizing costs of abrupt withdrawal. Names/leaders TBD.
+
+## C1-Q88 — Would you like civil unrest to follow this gradual progression from peaceful democratic advocacy toward institutional repression, political violence, domestic fragmentation and eventual international warfare?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Peaceful petitions/demonstrations → strikes and economic protest → polarization → emergency restrictions → civil disobedience → political violence by some radical elements (most citizens remain nonviolent) → militarized domestic enforcement → fragmented authorities and loyalties → internal conflicts and foreign intervention. Legitimate grievances and diminished citizen voting power drive distrust; repression can worsen instability. Aster commander faces order vs freedoms, Forge founder sees institutional failure, economist tries to preserve unity, journalist documents impacts, communities attempt nonviolent cooperation. Opening montage may depict this gradual transition.
+
+## C1-Q89 — Would you like traditional national military organizations to progressively fragment along constitutional, institutional, personal and humanitarian loyalties, with most conventional forces joining Aster but some experienced military personnel choosing Forge or remaining independent?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Constitutional loyalty → controversial domestic deployments → competing directives and legitimacy crisis → corporate financing → fragmentation and divergent allegiance. Majority of conventional forces join Aster; some experienced personnel join Forge out of conviction; others retire, return to civilian life or serve locally. Former colleagues/families divided. Aster leader's allegiance is difficult moral choice between country, constitution, civilian authority, personnel and humanity. No fixed national units, defections or alignments.
+
+## C1-Q90 — Would you like national and cultural identities to persist throughout the series while increasingly competing with corporate, regional and faction identities?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Nationality, language, culture, traditions and historical memory persist despite sovereignty loss. Regional, community, corporate and faction identities coexist and conflict. Aster stresses cooperation, citizenship, security and institutional continuity; Forge stresses progress, participation, prosperity and reconstruction. Economist remains Brazilian despite pragmatic Forge alignment; journalist Brazilian and humanitarian; American leaders interpret patriotism differently. Preserve regional architecture, music, accents and culture; no homogenization.
+
+## C1-Q91 — Would you like generational differences in the understanding of freedom, prosperity, ownership and environmental stability to become a recurring narrative theme throughout the series?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Older generations remember pre-crystal institutions and ownership; working adults experience gains then displacement; young adults gain knowledge but fewer independent careers; children normalize dependency and protected environments; future generations may lack memory of original Earth. Avoid age stereotypes and premature aging within short initial arc. Scientist grandchildren, journalist parents, harvesting executive childhood, economist historical memory and independent communities illustrate differences.
+
+## C1-Q92 — Would you like the transformation of human purpose, personal identity, dignity and fulfillment in an increasingly automated civilization to become a recurring philosophical theme throughout both campaigns?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Automation frees people from dangerous/repetitive labor and can enable creativity, education, relationships and discovery. Displacement, loss of occupational identity, dependency and isolation follow when gains concentrate; institutions offer purpose/belonging; individuals and communities find alternative meaningful lives. Dignity not contingent on productivity. Scientist values discovery, harvesting executive achievement, Forge collective purpose, Aster commander service, economist dignity beyond statistics, journalist relationships and reporting. No deterministic psychological outcomes.
+
+## C1-Q93 — Would you like capitalism to progressively transform from competitive free enterprise into a concentrated, post-competitive corporate economy, while preserving the distinction between entrepreneurship and corporate sovereignty as a recurring narrative theme?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Genuine early competition, innovation and private investment → capital barriers → acquisitions and displacement → four-corporation oligopoly → vertical integration and dependency → corporate sovereignty → rivalry between institutional blocs instead of robust independent markets. Executives' original entrepreneurial opportunities become less available to others. Independent communities experiment with private enterprise, cooperatives and distributed ownership; no single economic model portrayed as definitive.
+
+## C1-Q94 — Would you like the divergence between aggregate economic productivity, corporate prosperity and individual human prosperity to become a central recurring economic and cinematic theme, supported by our consistent fictional economic model?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Productive capacity, labor productivity, corporate valuations/profitability and asset concentration rise while unit costs decline; employment, participation, median household wealth, purchasing power, ownership and independence decline; public revenue stressed, aid dependence rises. Corporate earnings and independent reports use a shared factual ledger but different measures; falling reported unemployment may hide declining employment and participation (Q61). Conceptual curves not numeric forecasts; actual output and potential capacity must be distinguished when demand collapses.
+
+## C1-Q95 — Would you like the deterioration of inheritance and generational wealth to become a recurring narrative theme, contrasting the declining economic continuity of families with the increasingly permanent concentration of corporate wealth?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Traditional transferable property/savings/businesses → early gains → unemployment and savings depletion → asset sales → corporate acquisition → diminished inheritance → nontransferable memberships/access → inherited dependency; long-lived institutions retain assets. Journalist's Brazilian parents made responsible choices yet lose wealth through structural changes. Contrast corporate continuity, scientist philanthropy and community ownership experiments.
+
+## C1-Q96 — Would you like the traditional middle class to progressively disappear, replaced by a social hierarchy increasingly defined by institutional authority, ownership and access privileges?
+
+**Owner answer (verbatim):** Yes, with one caveat: I think the middle class and lower classes should become materially more poor as the game progresses, as the concentration of wealth is destroying the economic models that have previously existed
+
+**Approved direction and context:** OWNER AMENDMENT OVERRIDES any implication that dependent populations remain generally materially comfortable. Middle and lower classes become materially poorer, not merely less independent. Initial gains give way to overcrowding/homelessness, food insecurity, untreated illness, scarce/repaired goods, reduced mobility, weakened public education, depleted savings and rationed/interrupted utilities. Hierarchy: asset-controlling elite, institutional leadership, privileged specialists, dependent general population; displaced and independent communities outside it. Some protected individuals may retain privileges, not representative of general welfare. Cinematic contrast: familiar families and communities visibly deteriorate while elite facilities advance. Track real consumption, deprivation and service access, not only wealth or income.
+
+## C1-Q97 — Would you like the collapse of the traditional consumer economy and the subsequent transition toward institutional purchasing, strategic industrial production and wartime economics to become a major economic foundation of the campaign?
+
+**Owner answer (verbatim):** Yes. I would, I would. I would like to emphasize the prisoner's dilemma that the businesses are in. They are forced to automate and to reduce staff because of AI and crystal adding to their productivity. And as they do, they also are losing their shoppers. It's classic prisoner's dilemma between all of the organizations. Every business is forced to optimize to stay competitive in their markets. But as they do, they increasingly lose all of their consumers
+
+**Approved direction and context:** OWNER AMENDMENT: central multi-business collective-action trap modeled as a prisoner's dilemma. AI/crystal productivity incentivizes automation and staff cuts; firms retaining labor risk losing competitiveness, while automating firms initially benefit from other firms' employed consumers. Widespread automation erodes aggregate household purchasing power and demand; falling sales drive more cost reductions. Savings/credit temporarily sustain spending, then discretionary markets and businesses contract. Institutional purchasing, strategic infrastructure and wartime demand become increasingly important; essential-resource firms gain leverage, consumer firms fail. Not all firms benefit from war; incentives do not absolve accountability. Economist explains systemic trap, journalist juxtaposes earnings with poverty, executives react differently. Parallel to nations' inability to unilaterally restrain crystal exploitation.
+
+## C1-Q98 — Would you like the collapse of traditional government taxation and public financing, reinforced by international tax competition and corporate economic leverage, to become a central mechanism driving sovereign debt crises and the eventual deterioration of national sovereignty?
+
+**Owner answer (verbatim):** Yes, move forward with that recommendation, but also I would like to have it explore the impact of countries automating as well for, take a case example of if the U.S. automates all of its work for like service industries such as call centers, this will have a direct impact on India, where most of those call centers are directed to. Also IT work, if it's automated away, and much of that work is now done automatically by AI, the IT work will also decrease the revenues coming into India as fewer and fewer employees will be needed to manage that work. This reduction does not only affect one country, even though the source of the reduction is in one country. It affects other countries outside of that, adding to more conflict as the populace of the country impacted, such as India, now have even less economic mobility and resources, causing even more strife between countries, degrading the fabric of the UN even more
+
+**Approved direction and context:** OWNER AMENDMENT: fiscal crisis plus cross-border transmission of automation. Early tax gains → lost income/payroll, sales and independent business revenue → rising assistance/environmental costs → deficits/debt → corporate finance → sovereignty concessions. International tax competition limits ability to tax mobile investment; corporate, automation and wealth taxes, public ownership, borrowing and relief attempted. Fictional US-to-India case: US automation replaces outsourced call center, software/IT, support and business-process work; Indian contracts, employment, service export receipts, domestic demand, mobility, tax base and fiscal capacity decline even absent equivalent local automation. Broader examples: automated domestic manufacturing, traditional energy/material displacement, agricultural exports, remittances, import affordability. Track services and goods exports, cross-border labor displacement, FDI, capital flows, trade balance, foreign reserves, remittances, public finance, material poverty and bilateral grievances. UN becomes strained by competing legitimate demands; compensation/tech sharing proposals fail to scale. Do not assert real-world shares or treat fictional scenarios as forecasts. Brazil crisis structurally grounded, not incompetent governance.
+
+## C1-Q99 — Would you like the deterioration of traditional globalization, the erosion of national comparative advantages and the emergence of competing corporate-controlled economic blocs to become a major foundation for the transition toward World War III?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** International specialization and trade → AI/crystal acceleration → domestic substitution → erosion of traditional comparative advantages → export contraction → protectionism and economic nationalism → proprietary infrastructure dependency → Aster/Forge economic ecosystems. Globalization changes form, does not vanish; countries become less dependent on some trading partners and more dependent on dominant corporations. Lost trade ties weaken incentives for peace, not deterministic war. US/India case recurs alongside others.
+
+## C1-Q100 — Would you like the deterioration of traditional international humanitarian assistance and its replacement by increasingly conditional corporate and faction-controlled assistance to become another major foundation of the campaign?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Traditional aid and genuine technological optimism → cross-border displacement and rising needs → donor fiscal/material hardship → domestic opposition and funding contraction → corporate relief fills vacuum → conditional economic/political concessions → faction alignment for survival. Both former donor and recipient populations have legitimate needs. Scientist advocates cooperation, Forge founder initially genuinely assists, Aster commander faces resource constraints, economist makes difficult concessions, journalist covers both, communities share limited resources. Original humanitarian partnership gains tragic contrast.
+
+## C1-Q101 — Would you like genuine attempts at economic redistribution and structural reform to become a recurring narrative theme, with their ultimate inadequacy arising primarily from failures of international cooperation, institutional accountability and collective action?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Credible reforms with genuine partial/temporary successes: UBI (fiscal capacity), automation/wealth taxes (competition and political leverage), public ownership (capital/debt), citizen dividends (distribution disputes), international compensation (responsibility disputes), cooperatives (technology/capital access), shorter hours (competitive cost pressure), antitrust (infrastructure and institutional capture). No inherent policy failure or prescribed ideology. Fifth collective-action dilemma: unilateral redistribution costs vs competitors, failure to distribute gains at scale. Economist credible and active; local community successes demonstrate alternatives.
+
+## C1-Q102 — Would you like the four corporate executives to undergo distinct, gradual psychological and moral transformations, in which competitive pressures, accumulated compromises and increasing institutional power progressively distort their original humanitarian ideals?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Idealism → competitive necessity → organizational duty → compromise/rationalization → institutional exceptionalism → claimed moral authority → authoritarian justification. Harvesting: production/ jobs/economic stability; materials: future innovation solves previous damage; energy: efficient allocation via concentration; Forge: humanitarian moral obligation becomes imposition of solutions. Archive early interviews vs later choices; explain pressures without absolving responsibility. Original fictional characters, not assertions about inspirations.
+
+## C1-Q103 — Would you like the progressive physical, intellectual and psychological isolation of powerful leaders to become a recurring character-development theme, contributing to their declining empathy and increasing institutional authoritarianism?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Accessibility → organizational growth → mediated information → security isolation → advisory echo chambers → AI reports substitute firsthand experience → diminished challenge → detachment. Harvesting loses connection to childhood poverty; materials focuses on breakthroughs; energy on metrics; Forge on reinforcing advisors. Journalist access changes informal conversations to PR/legal/security managed appearances, restricted questions and possible refusals. Scientist maintains family, academic and citizen relationships. No abrupt personality shifts.
+
+## C1-Q104 — Would you like institutional conformity, distributed moral responsibility and the diminishing ability of ordinary employees to challenge corporate decisions to become recurring narrative themes throughout both campaigns?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Shared humanitarian mission → performance culture → competitive pressure → moral compartmentalization → conformity → dependence on income/housing/healthcare → suppressed dissent → diffused responsibility → institutionalized harm even when employees object. Engineers, managers, researchers, military personnel and whistleblowers face conscience vs obligations; recurring employees may remain, reform, resign, disclose misconduct or seek community refuge. Journalist protects sources; individual accountability remains.
+
+## C1-Q105 — Would you like corporate benevolence and institutional paternalism to evolve into a recurring narrative theme, in which genuine humanitarian achievements increasingly become the justification for economic dependency, political authority and authoritarian control?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Humanitarian innovation → social responsibility → economic protection → essential services → corporate citizenship → guardianship → claimed moral exceptionalism → benevolent authoritarianism. Aid is real, as are dependencies and conditions; housing example. Aster collective responsibility/security/institutional legitimacy; Forge moral obligation/reconstruction/demonstrated achievements. Advertisements and announcements retain optimism as ordinary material poverty worsens. Humanitarian missions may genuinely help while increasing faction influence; no mechanics locked.
+
+## C1-Q106 — Would you like the voluntary surrender of individual freedoms in exchange for material survival, security and institutional protection to become a central recurring philosophical theme throughout both campaigns?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Independence → insecurity → institutional aid → concessions → normalization → active support → social pressure → generational acceptance → entrenched restrictions. Aster freedom for security, Forge freedom for material survival; substantial genuine public support. Constrained consent is not necessarily meaningful free choice; parents protecting families are not foolish or morally deficient. Journalist interviews citizens; leaders interpret support differently, communities show costs of autonomy.
+
+## C1-Q107 — Would you like the gradual deterioration of judicial independence, equality before the law and meaningful access to justice to become a recurring narrative theme, with Aster and Forge developing distinct legal systems that increasingly prioritize institutional authority over individual rights?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Independent courts → resource inequality/litigation → regulatory influence → private arbitration → corporate jurisdiction → AI-assisted judgments → unequal representation/appeal → institutional immunity → selective justice. Formal rights persist but practical exercise deteriorates. Aster constitutional/international traditions become emergency authority and security deference; Forge contracts, corporate administration and algorithmic arbitration erode protections. Journalist legal intimidation, economist enforcement constraints, Aster commander lawful orders vs principles, Forge leader frustration with procedure. Local governance alternatives imperfect. Specific laws TBD.
+
+## C1-Q108 — Would you like citizenship to progressively transform into conditional institutional membership, with individual rights, legal protections and access to essential resources increasingly determined by corporate and faction affiliation?
+
+**Owner answer (verbatim creative approval; sync instruction omitted):** Yes, move forward with that recommendation.
+
+**Approved direction and context:** National citizenship → corporate membership benefits → essential service dependency → authorized territorial residency → conditional privileges → differentiated practical rights → membership loss can cause displacement/deprivation → institutional affiliation determines protection. Cultural and often legal nationality persists (Q90); functionally stateless means lack of practical protection, not necessarily legal statelessness. Aster collective constitutional citizenship subordinated to security; Forge contractual economic membership substitutes conditional privileges. Recurring family loses independence, relocates and faces membership conditions; economist sees erosion of Brazilian protections, journalist examines rights vs privileges, communities uphold dignity independent of productivity. Exact classifications, procedures and scenes TBD.
 
 ## Open decisions
 Exact dates, scientific chemistry, monetary and voting formulas, corporate territorial boundaries, AI systems, sector-specific implementation, independent community identities, economics parameters, national alignments, corporate names, character names/visuals, slogans, scene text, mission sequence, tech unlocks, final outcomes and licensing remain TBD. Continue one question at a time; record owner approval.
