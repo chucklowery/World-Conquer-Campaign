@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "status": "Draft",
+  "geography": "Unassigned illustrative fictional population",
+  "note": "Synthetic Q61 illustration only; not canon, historical data or forecast. Claims and discouraged-worker counts not estimated.",
+  "rows": [
+    {
+      "year": 2026,
+      "unemployment_pct": 6,
+      "participation_pct": 65,
+      "employment_population_pct": 61.1
+    },
+    {
+      "year": 2027,
+      "unemployment_pct": 9,
+      "participation_pct": 64,
+      "employment_population_pct": 58.24
+    },
+    {
+      "year": 2028,
+      "unemployment_pct": 17,
+      "participation_pct": 60,
+      "employment_population_pct": 49.8
+    },
+    {
+      "year": 2029,
+      "unemployment_pct": 23,
+      "participation_pct": 53,
+      "employment_population_pct": 40.81
+    },
+    {
+      "year": 2030,
+      "unemployment_pct": 20,
+      "participation_pct": 42,
+      "employment_population_pct": 33.6
+    },
+    {
+      "year": 2031,
+      "unemployment_pct": 15,
+      "participation_pct": 32,
+      "employment_population_pct": 27.2
+    }
+  ]
+}

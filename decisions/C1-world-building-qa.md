@@ -1,4 +1,4 @@
-# C1 — World-building Q&A (01–45)
+# C1 — World-building Q&A (01–63)
 
 C1 decision record: owner approvals in the 2026-12-05 design Q&A. This is a faithful decision summary, not a verbatim transcript. Suggested specifics not approved remain Draft/TBD; later decisions supersede earlier contradictory suggestions.
 
@@ -209,6 +209,114 @@ C1 decision record: owner approvals in the 2026-12-05 design Q&A. This is a fait
 **Owner instruction (verbatim):** Also base the journalist interview style on Steven Bartlett and kayla scanlon
 
 **Approved direction:** Steven Bartlett and Kyla Scanlon-inspired approach combining intimate long-form personal/entrepreneurial conversations, thoughtful follow-ups, accessible economic explanations and human consequences. Original fictional voice, questions, appearance and format; no impersonation, copied scripts or implied endorsement. See [interview direction](../production/interview-direction.md).
+
+## C1-Q46 — Should the scientist help found the charter and chair its independent ethical oversight committee?
+
+**Owner answer (verbatim):** Yes.
+
+**Approved direction and context:** Founding architect/co-author of humanitarian charter; chairs independent scientific and ethical oversight committee. Initially respected and publicly credible; corporate resistance progressively delays, challenges, circumvents and ignores recommendations. Increasingly marginalized and reliant on journalist to convey findings. Precise committee powers and legal structure TBD.
+
+## C1-Q47 — Should the scientist be a composite inspired by Geoffrey Hinton, J. Robert Oppenheimer and Carl Sagan?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Approved creative references: foundational research and concern about consequences (Hinton), moral conflict about destructive applications (Oppenheimer), enthusiasm, humanitarian optimism and accessible communication (Sagan). Warm, curious, humanitarian academic; proposed weakness underestimates commercial ambition. Original fictional traits, not assertions about real people.
+
+## C1-Q48 — Should the independent scientist be Japanese?
+
+**Owner answer (verbatim):** No, I want him to be Americana. I would like his characteristics to be based on Neil deGrasse Tyson.
+
+**Approved direction and context:** American; Neil deGrasse Tyson primary personality and public communication inspiration, retaining Q47 references for scientific and ethical arc. Charismatic, animated, humorous, curious, entertaining, relatable analogies and debate. Do not mimic actual voice, likeness, or attribute fictional life, distress or death to real inspirations.
+
+## C1-Q49 — Should the scientist be a financially independent humanitarian philanthropist?
+
+**Owner answer (verbatim):** Yes, I would like to move forward with that recommendation. However, I want to make a couple of adjustments to that. First is the wealth comes from his writing, books and other materials, and narrating videos and movies. The wealth does not come from his scientific discoveries in crystal. The initial discoveries produced no wealth for him as they were done via academia.
+
+**Approved direction and context:** Media, writing, books, educational materials and narration/film/video work generate personal wealth, not crystal research, patents, corporate equity or commercialization proceeds. Academic open peer-reviewed discovery produces no wealth for him. Uses substantial wealth for independent research foundation, restoration and humanitarian initiatives; even this foundation struggles against corporate capital. Exact wealth and foundation legal details TBD.
+
+## C1-Q50 — Should he already be an internationally recognized scientific celebrity before 2026?
+
+**Owner answer (verbatim):** Move forward with that recommendation.
+
+**Approved direction and context:** Pre-breakthrough public reputation from academic accomplishments, books, educational programming, documentaries, appearances; credibility accelerates enthusiasm for crystal. Journalist knows him professionally before discovery. Archival media establish him as a person, later contrast changing views. No specific program titles or dates yet.
+
+## C1-Q51 — Should he be a devoted husband, father and grandfather?
+
+**Owner answer (verbatim):** Yes, move forward with the recommendations
+
+**Approved direction and context:** Married with adult children and grandchildren; loving, fulfilling family; desire to improve future generations partly personal. Family scenes reveal humor and everyday life. His family's love and support remain genuine; no suggestion they failed him, that suicide is inevitable, or that professional circumstances alone explain his death. Family identities, ages and scenes TBD.
+
+## C1-Q52 — Should the scientist and family develop close personal relationship with the journalist?
+
+**Owner answer (verbatim):** Move forward with the recommendation
+
+**Approved direction and context:** Intellectual collaboration and friendship evolves into extended family relationship with wife, children and grandchildren. Early interviews popular for humor and curiosity; increasingly trusts her to report findings independently. Eventual death profoundly affects her and family; ongoing reporting honors shared values without romanticizing death. No journalist/player Commander interaction (Q56).
+
+## C1-Q53 — Should journalist come from Brazilian middle-class family whose prosperity reflects historical recovery?
+
+**Owner answer (verbatim):** Yes, move forward with that recommendation.
+
+**Approved direction and context:** Parents experienced earlier economic instability and gained security through education, employment and responsible financial decisions. Childhood benefits from mobility and institutions. Family's financial security and accumulated generational wealth deteriorate in fictional crisis; recurring personal measure of macroeconomic change. Family names, precise history and outcomes TBD.
+
+## C1-Q54 — Should journalist progress from successful media entrepreneur to audience-funded investigator?
+
+**Owner answer (verbatim):** I like that recommendation very much. Move forward with that recommendation.
+
+**Approved direction and context:** Builds successful independent media company from interviews, educational content, advertising/sponsorships and audience growth; resources support employees and editorial freedom. Corporate sponsors withdraw as criticism grows. Sacrifices commercial opportunity, restructures toward subscriptions/direct audience support to preserve independence. Decline from structural concentration and retaliation, not poor management.
+
+## C1-Q55 — Should her media company become decentralized international reporting network?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Retains loyal core colleagues as business contracts, develops decentralized voluntary network of independent journalists/correspondents, scientists, humanitarian workers and citizens across faction territories. Preserves testimony and historical evidence despite censorship/displacement. Human resilience and distributed cooperation contrast Aster/Forge concentration. Network name, members, organization and infrastructure TBD.
+
+## C1-Q56 — Should journalist occasionally interact directly with both player Commanders through humanitarian circumstances?
+
+**Owner answer (verbatim):** No. The journalist and the commanders should never interact in any way. The commander should only witness the journalist's broadcasts, but have no interaction. There should be no interaction between the two characters.
+
+**Approved direction and context:** Hard canon: no meetings, direct or indirect communication, interviews, mission dispatch, requests, assistance directed by her, collaboration, embedded encounters or other interaction between journalist and either player Commander. Commanders only witness her broadcasts/recorded interviews/documentaries/news as spectators. Faction leaders may be interviewed, distinct from player Commanders. Two separate narrative channels; no exceptions.
+
+## C1-Q57 — Should mainstream international reporting transition to decentralized independent distribution as censorship intensifies?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Early polished studio interviews and documentaries widely distributed; sponsor withdrawal, platform restrictions and political censorship lead to audience-funded reports, correspondent network, field footage, distributed archives. Production circumstances change but factual rigor and humanity endure. Both campaigns witness broadcasts only; no player interaction.
+
+## C1-Q58 — Should she experience escalating persecution and displacement while remaining voice of resilience?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Celebrity initially protects her; escalating corporate pressure, discrediting, censorship, surveillance, legal intimidation and displacement. Remains journalist, not military participant, political figure or revolutionary leader. Continues independent work and humanitarian principles; ultimate fate explicitly undetermined. Specific incidents TBD.
+
+## C1-Q59 — Should she evolve toward mature optimism about ordinary humanity?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Informed optimism: admiration for exceptional leaders and technology evolves through evidence and experience into faith in ordinary people, families, communities, voluntary cooperation and distributed power. Loses innocence not humanity; contrast Forge concentration. Show through human experiences and network, not ideological speeches.
+
+## C1-Q60 — Should recurring civilians and families form secondary narrative layer through reporting?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Follow recurring ordinary people across both campaigns, revisiting circumstances over years; supplement with individual human-interest stories. Candidate worker, farmer, business owner, healthcare professional, teacher, family and community organizer. Initial benefits, then varying hardships; some stories show ingenuity, generosity and recovery. No individual civilian named or locked yet.
+
+## C1-Q61 — Should a consistent fictional global economic model support storytelling?
+
+**Owner answer (verbatim):** Yes. I would like to keep, maintain yes, I would like to continue with that recommendation. I would also like to add another indicator being unemployment rate as this economic impact will also result in many people losing their jobs. Some of the news reporting should focus on invalid or incorrect jobless claim numbers because people have given up hope and have stopped looking for jobs
+
+**Approved direction and context:** Approved integrated economics: statistics, personal interviews, environment and corporate announcements share consistent internal timeline. Track wealth concentration, corporate valuations, sovereign debt/borrowing, employment, unemployment, participation, claims, discouraged workers, underemployment, real household income/savings, poverty, energy output/affordability, government revenue and services. Distinguish unemployment survey from benefit claims: discouragement and exhausted eligibility can cause different gaps. Accurate narrow statistics can be misleading; explicitly distinguish selective reporting from erroneous/fabricated figures. Journalist exposes omissions and human costs. Illustrative prior 2026–31 series preserved as Draft only; no calibrated national forecasts.
+
+## C1-Q62 — Should government social assistance and universal basic income evolve into corporate-dependent support?
+
+**Owner answer (verbatim):** Yes
+
+**Approved direction and context:** Governments initially fund genuine relief/basic income for technological displacement; fiscal pressure, debt and shrinking revenue produce corporate financing and eventually administration/conditional access to income, jobs, housing and services. Aster institutionally administered corporate-financed model versus Forge direct corporate/centralized support as proposed differentiation. Benefits are real; problem is concentration and absence of alternatives, not assistance itself. Policy terms/dates TBD.
+
+## C1-Q63 — Should gradual decline of personal ownership and corporate-controlled access become central economic model component?
+
+**Owner answer (verbatim creative approval; sync instruction omitted):** Yes, move forward with this recommendation.
+
+**Approved direction and context:** Subscription/access initially convenient and affordable; household distress, unemployment and eroded savings constrain ownership; corporations acquire distressed homes, businesses and infrastructure; dependency on corporate housing, transport, energy, healthcare and technology increases, potentially conditional. Journalist's parents illustrate loss of generational wealth. Technological abundance diverges from individual prosperity. Specific services, conditions, timelines and values TBD.
 
 ## Open decisions
 Exact dates, scientific chemistry, economics parameters, national alignments, corporate names, character names/visuals, slogans, scene text, mission sequence, tech unlocks, final outcomes and licensing remain TBD. Continue one question at a time; record owner approval.

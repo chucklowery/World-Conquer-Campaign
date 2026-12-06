@@ -1,0 +1,15 @@
+# Recurring civilian stories (NAR-001)
+
+Approved Q53, Q60–63. Secondary layer across both campaigns, primarily journalist reporting. Revisit ordinary people/families over years, supplement with new human-interest stories. Not all outcomes tragic: include generosity, ingenuity, voluntary cooperation and resilience. No individual civilian names or arcs locked.
+
+| Candidate | Initial benefit | Later challenge or response |
+|---|---|---|
+| Manufacturing worker | Productivity | Automation/displacement |
+| Farming family | Affordable energy/improved technology | Ecological harm |
+| Small business owner | Reduced operating costs | Consolidation/closure |
+| Healthcare professional | Advanced treatment | Unequal access |
+| Teacher | Educational resources | Institutional decline/censorship |
+| Young family | Opportunity | Erosion of security and ownership |
+| Community organizer | Infrastructure | Voluntary rebuilding |
+
+Journalist's own parents are approved middle-class Brazilian family whose security arose from historical recovery; deterioration demonstrates loss of generational progress. Specific family members, locations, outcomes and dates TBD. Scientist's loving family and journalist's extended-family relationship are approved; no blame for his eventual death. [Economic model](../world/economic-model.md).

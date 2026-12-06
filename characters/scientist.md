@@ -1,8 +1,15 @@
 # Independent scientist (CHR-001)
 
-Status: Draft persona with approved C1 foundation. Male; international scientific community, politically independent. Celebrates restoration and discoveries in recurring shared broadcasts; growing concern, advocacy, isolation and distress as consequences mount. Late-series news report of death by suicide, no method or depiction, no inevitability or moral redemption; acknowledge complex mental health, portray human loss. Prior humanitarian collaboration with both leaders. Name, country, exact career, relationships and appearance TBD.
+Status: Draft persona with approved C1 foundation through Q52. American male academic researcher; politically independent. Original personality/public communication primarily inspired by Neil deGrasse Tyson: charismatic, animated, humorous, approachable scientific educator, curious and enthusiastic. Geoffrey Hinton, J. Robert Oppenheimer and Carl Sagan inform foundational research, moral conflict and humanitarian scientific optimism (Q47–48). Do not mimic likeness/voice or attribute fictional conduct, distress or death to these real people.
 
-Full C2 persona, voice, relationships and design references pending.
+## Career, wealth and independence (Q49–50)
+Internationally recognized scientific celebrity before 2026; academic accomplishments, writing, books, educational materials, documentary/video/movie narration and media work generate personal wealth and credibility. Open peer-reviewed academic crystal discoveries generate no personal wealth; no crystal commercialization windfall. Dedicates substantial media-derived wealth to independent research foundation, environmental restoration and humanitarian work. Even this independent institution becomes comparatively under-resourced as four corporations accumulate capital. Exact financial/legal arrangements TBD.
 
-## Q44–45
-Independent scientific adviser to consortium; supports initial humanitarian aims and oversight, not a corporate signatory. Proposed shared archival interview; later increasingly advocates restraint while materials executive advocates innovation. Exact authority TBD.
+## Consortium and authority (Q44–46)
+Independent adviser, founding architect/co-author of humanitarian charter and chairman of independent scientific and ethical oversight committee; not corporate signatory or aligned with either faction. Initially respected, recommends restraint as consequences emerge. Recommendations contested, circumvented and eventually ignored. Committee powers, exact findings, timing TBD. See [oversight](../organizations/scientific-oversight.md).
+
+## Family and relationships (Q18–19, Q51–52)
+Devoted husband, adult children and grandchildren; loving fulfilling family life. Concern for future generations partly rooted in family. Former humanitarian collaboration with Forge founder and Aster supreme commander. Intellectual collaboration and close personal friendship with Brazilian journalist evolve into extended family relationship; early entertaining interviews, later independent reporting of findings. Wife, children, grandchildren and other friends provide genuine support. No player Commander interaction with journalist.
+
+## Arc and safeguards
+Pre-discovery public credibility amplifies optimism; independent research and oversight give way to public caution, marginalization, emotional distress and complex mental-health struggles. Eventual late-series news report of death by suicide: no method, depiction, romanticization, inevitability, single-cause attribution or suggestion family failed him. Family and journalist's grief and resilience are human consequences; no implication that death was necessary to motivate others. Exact timing, name, appearance, family identities, foundation and full C2 design TBD.

@@ -217,6 +217,61 @@
         "CHR-006",
         "CHR-007"
       ]
+    },
+    {
+      "id": "ORG-002",
+      "type": "organization",
+      "path": "organizations/scientific-oversight.md",
+      "status": "Draft",
+      "references": [
+        "CHR-001",
+        "DOC-001",
+        "ORG-001"
+      ]
+    },
+    {
+      "id": "ORG-003",
+      "type": "organization",
+      "path": "organizations/scientific-oversight.md",
+      "status": "Draft",
+      "references": [
+        "CHR-001",
+        "ORG-002"
+      ]
+    },
+    {
+      "id": "ORG-004",
+      "type": "organization",
+      "path": "organizations/independent-media-network.md",
+      "status": "Draft",
+      "references": [
+        "CHR-004",
+        "CHR-001",
+        "CHR-008"
+      ]
+    },
+    {
+      "id": "NAR-001",
+      "type": "narrative-layer",
+      "path": "characters/civilian-stories.md",
+      "status": "Draft",
+      "references": [
+        "CHR-004",
+        "CHR-008",
+        "ECO-001"
+      ]
+    },
+    {
+      "id": "ECO-001",
+      "type": "world-model",
+      "path": "world/economic-model.md",
+      "status": "Draft",
+      "references": [
+        "FAC-AST",
+        "FAC-FRG",
+        "CHR-004",
+        "CHR-008"
+      ]
     }
   ]
 }

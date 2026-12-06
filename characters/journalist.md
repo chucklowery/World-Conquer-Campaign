@@ -6,3 +6,15 @@ Status: Draft persona with approved C1 foundation. Brazilian female curiosity-dr
 Former student, protégé and close friend of CHR-008, who encouraged curiosity about economics, institutions and human welfare. Early interviews warm and intellectually engaging; later political accountability strains friendship, particularly when Brazil reluctantly aligns with Forge. Journalist remains independent. Homeland suffering is personally meaningful.
 
 Interview inspiration: Steven Bartlett and Kyla Scanlon; intimate personal long-form interviews, thoughtful follow-ups and accessible economics connected to everyday life. Original voice, cadence, appearance, questions and branding; no copying or impersonation. [Interview direction](../production/interview-direction.md). Full C2 persona, design and casting pending.
+
+## Approved Q50–60
+Scientist CHR-001 is pre-2026 scientific celebrity and intellectual companion; close friendship extends to his family, who embrace her as extended family. Early shared humor/curiosity; later trusted independent reporting. His death is a personal loss, handled without romanticizing it.
+
+Brazilian middle-class family whose prosperity reflects historical recovery; parents experienced economic instability and built security through education, employment and responsible financial decisions. Their savings, purchasing power and ownership erode amid fictional crisis. Their identities, locality, events and ultimate outcomes TBD.
+
+Builds financially successful independent media company through interviews, educational content, advertising/sponsors/audience growth. Corporate pressure and sponsor withdrawal undermine business despite competent management; transitions to subscriptions/direct audience support to preserve editorial independence. Retains loyal team and builds decentralized [international reporting network](../organizations/independent-media-network.md). Mainstream studio distribution progressively restricted; field reports and distributed archives maintain evidence. Escalating discrediting, surveillance, censorship, legal pressure and displacement; ultimate fate open. Remains journalist, not political, military or revolutionary leader.
+
+Informed optimism: admiration for extraordinary individuals evolves into faith in ordinary people and voluntary cooperation; show via experience, not ideological speeches. Recurring [civilian stories](civilian-stories.md), including her family, humanize consistent [economic indicators](../world/economic-model.md).
+
+## Hard separation rule Q56
+Neither player Commander EVER meets, communicates with (directly or indirectly), interviews, assists at her request, collaborates with or interacts with the journalist. No mission assignment, embedded military encounter or contact. Only witnesses her broadcasts/recorded media. She may interview other named characters, including the supreme commander and Forge founder, who are not the player Commanders. No exceptions without explicit owner revision.

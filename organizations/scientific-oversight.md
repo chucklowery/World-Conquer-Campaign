@@ -1,0 +1,5 @@
+# Independent scientific oversight and research foundation
+
+Approved Q46, Q49. Two separate institutions/functions: ORG-002 independent scientific and ethical oversight committee of charter, chaired by founding architect CHR-001; ORG-003 independent research foundation funded by his personal media-derived wealth. Exact institutional names, legal powers, funding, staffing and dates TBD; do not conflate committee with foundation.
+
+Committee initially respected, provides scientific guidance and ethical recommendations. As ecological evidence accumulates, corporations contest, delay and circumvent recommendations; authority declines and scientist turns to independent public communication. He remains politically independent, not corporate signatory. Research foundation supports independent science, restoration and humanitarian causes; growing corporate resources dwarf its capacity. No wealth from crystal patents, royalties, equity or discovery. [Scientist](../characters/scientist.md), [charter](../corporations/humanitarian-charter.md).
