@@ -22,3 +22,6 @@ Show diverse legitimate grassroots concerns, divided families, cultural continui
 
 ## Q109–111: communities under overlapping authority
 Possible recurring stories: families unable to reach nearby protected services, cultural preservationists, displaced travelers, peaceful dissenters affected by security restrictions and personnel confronting moral obligations. Local populations are diverse, not inherently hostile; preserve civilian agency and the distinction between dissent and violence. No specific incidents, characters or outcomes approved. See [social fragmentation](../world/social-and-institutional-fragmentation.md).
+
+## Q117–122: household and agricultural consequences
+Proposed recurring Brazilian farming family experiences fertilizer price/availability stress, ecological and automation pressures, debt and corporate dependency; journalist's parents' retirement assets and savings erode despite prudent choices. Other stories show displaced fossil-fuel workers, logistics and traditional manufacturing workers, conditional credit/currency access. No specific outcomes or identities fixed. See [industrial transition](../world/industrial-and-financial-transition.md).

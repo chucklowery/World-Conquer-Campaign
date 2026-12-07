@@ -7,3 +7,6 @@ Original character inspired by Jensen Huang: very poor working-class childhood, 
 
 ## Q91–104: opportunity and institutional isolation
 His working-class childhood and entrepreneurial ascent contrast with declining social mobility and disappearing inheritance. Competitive pressure leads to labor reductions despite human costs (Q97). Production and economic stability become his rationalizations; growing security, advisory layers and distance from ordinary workers diminish firsthand understanding. Gradual change; not a factual claim about real inspirations. See [leadership culture](../corporations/leadership-and-institutional-culture.md).
+
+## Q112–117: industrial specialization
+Cultivation, collection and logistics expertise depends on seed material, regional conditions, capital and industrial automation; finite external energy and raw inputs constrain growth. Public cultivation science contrasts with privately concentrated scale. See [crystal science](../world/crystal-science.md).

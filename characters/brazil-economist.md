@@ -13,3 +13,6 @@ Explains business automation prisoner's dilemma, divergence between productivity
 
 ## Q109–111: Brazilian sovereignty and civilian protection
 Confronts mobility restrictions within Brazil and competing jurisdictions that undermine practical citizenship. Advocates for civilian protections amid corporate expansion, local cultural grievances and competing armed forces. Preserve ideological independence and Brazilian agency; no approved specific incidents or groups. See [social fragmentation](../world/social-and-institutional-fragmentation.md).
+
+## Q118–124: sectoral and monetary crisis
+Explains fictional China/India fossil-fuel substitution and exporter losses, fertilizer/chemical supply shocks, Brazilian agricultural costs and export/foreign exchange/fiscal distress; competent leadership pursues alternatives. International credit and household wealth deteriorate. Attempts to preserve national currency, possible painful acceptance of Forge monetary system remains proposed. Ideological independence and reluctant Forge alignment remain canon. See [industrial transition](../world/industrial-and-financial-transition.md).

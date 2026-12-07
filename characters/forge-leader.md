@@ -12,3 +12,6 @@ Genuine regulatory and economic reform failures, cross-border displacement and h
 
 ## Q109–111: local opposition and paternalism
 Increasingly frustrated when communities oppose institutions he believes improve material welfare; cultural identity and political autonomy cannot be replaced by material assistance. Genuine threats to populations and infrastructure reinforce his rationale for concentrated authority. Questions effectiveness and legitimacy of international enforcement, but remains accountable for choices. See [social fragmentation](../world/social-and-institutional-fragmentation.md).
+
+## Q112–124: integrated reconstruction
+Vertical cultivation, harvesting, processing, energy, computation and robotics enable reciprocal innovation. Provides genuine reconstruction, logistics, finance and energy assistance to distressed countries; partnerships and mutual protection form Forge Compact around 2030–31. Rebuild civilization is sincere original purpose, not initial intent to wage global war. Monetary and sovereignty concessions evolve later. See [timeline](../world/timeline.md).

@@ -19,3 +19,6 @@ Warns about gradual normalization of military crystal use and human delegation o
 
 ## Q82–106: uncertainty, restraint and human dignity
 Admits early errors, updates environmental models and warns of irreversible thresholds; participates in genuine regulation efforts and advocates evidence-based restraint while acknowledging costs of abrupt withdrawal. Maintains personal relationships despite fame; values liberation from labor for knowledge, creativity and relationships. No single-cause account of eventual death. See [environmental progression](../world/environmental-progression.md).
+
+## Q112–116: scientific development
+Open crystal cultivation and restoration precede discovery of finite external-energy storage and conversion. He studies cumulative lifecycle harm, ecological interactions, biological adaptation and remediation dependency, updating evidence and uncertainty. AI accelerates science but proprietary compute creates verification barriers. See [crystal science](../world/crystal-science.md).
