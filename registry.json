@@ -374,6 +374,20 @@
         "CHR-007",
         "CHR-004"
       ]
+    },
+    {
+      "id": "ECO-003",
+      "type": "world-model",
+      "path": "world/industrial-and-financial-transition.md",
+      "status": "Draft",
+      "references": [
+        "ECO-001",
+        "ECO-002",
+        "TEC-001",
+        "SOC-001",
+        "POL-001",
+        "CHR-008"
+      ]
     }
   ]
 }

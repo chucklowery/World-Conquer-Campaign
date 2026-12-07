@@ -4,7 +4,7 @@ Creative source of truth for the [World Conquer RTS](https://github.com/chucklow
 
 Start with [AGENTS](AGENTS.md), [roadmap](ROADMAP.md), [Campaign Bible](world/campaign-bible.md), [C1 Q&A](decisions/C1-world-building-qa.md), [timeline](world/timeline.md), [Brazil opening conflict](campaigns/brazil-opening-conflict.md) and [character index](characters/README.md). [Integration contract](integration/game-contract.md) and [source baseline](integration/source-baseline.md) guide game handoff. [Templates](templates/README.md) govern new artifacts.
 
-C0 bootstrap and C1 decisions Q01–111 recorded; C1 remains open for owner review and further questions. No generated media or final scripts yet. All post-baseline geopolitics are fictional. Run `python3 tools/validate.py` before PRs.
+C0 bootstrap and C1 decisions Q01–124 recorded; C1 remains open for owner review and further questions. No generated media or final scripts yet. All post-baseline geopolitics are fictional. Run `python3 tools/validate.py` before PRs.
 
 New C1 references: [consortium](corporations/consortium.md), [humanitarian charter](corporations/humanitarian-charter.md), [consortium archive](cinematics/consortium-archive.md), [journalist interview direction](production/interview-direction.md).
 
@@ -15,3 +15,5 @@ Q64–81 references: [corporate sovereignty and institutions](world/corporate-so
 Q82–108 references: [environmental progression](world/environmental-progression.md), [collective-action economics](world/collective-action-economics.md), [social and institutional fragmentation](world/social-and-institutional-fragmentation.md), [leadership and institutional culture](corporations/leadership-and-institutional-culture.md). Owner amendments Q96–98 take precedence over conflicting prior proposals.
 
 Q109–111 extend [social and institutional fragmentation](world/social-and-institutional-fragmentation.md) with overlapping borders, local resistance and terrorism, the repression feedback cycle, and weakening humanitarian accountability. Q109 owner amendment is preserved verbatim in the decision record.
+
+Q112–124 references: [crystal science](world/crystal-science.md), [industrial and financial transition](world/industrial-and-financial-transition.md), [foundational timeline](world/timeline.md), [factions](factions/README.md). Q118 owner amendment preserved verbatim; Q123 establishes approximate 2030 playable opening and Q124 formal formation during/after Brazil conflict. C1 remains open pending geography, remaining decisions and owner review.
