@@ -11,3 +11,6 @@ The business automation prisoner's dilemma (Q97) is central; competitive necessi
 
 ## Q109–111: sovereignty and humanitarian ethics
 Territorial control is not popular legitimacy. Cultural preservation and peaceful dissent remain distinct from armed resistance and terrorism targeting civilians. Genuine threats and overbroad repression may reinforce one another; reconciliation and accountable security are possible. Weakening international enforcement does not remove humanitarian obligations. Depict civilian consequences and moral choices without glorifying attacks or treating any population as uniformly hostile. See [social fragmentation](social-and-institutional-fragmentation.md).
+
+## Q112–124: scientific and historical direction
+Use deliberately cultivated crystal, finite externally supplied energy, multi-stage industrial harm, AI-enabled innovation and persistent scarcity. The China/India fossil-fuel shock and Brazil fertilizer disruption demonstrate unintended international consequences; distinguish researched historical baselines from fiction. Opening montage moves from 2026 discovery to 2027 prosperity, 2028 divergence, 2029 instability and ~2030 playable Brazil conflict. Reserve more extreme developments for later arcs. Both factions arise from sincere humanitarian purposes; exact founding events TBD. See [timeline](timeline.md).

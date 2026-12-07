@@ -38,3 +38,6 @@ Preserve genuine early benefits and credible alternatives; explain structural pr
 | 7 Planetary crisis | Extensive ecological transformation | Original planetary state may not be recoverable; adaptation possible |
 
 Stages are not globally synchronized or fixed mission unlocks. Different regional ecological conditions and protective access may coexist. No uncontrolled crystal reproduction, monster-apocalypse or inevitable extinction.
+
+## Q112–115: lifecycle mechanisms and remediation feedback
+Controlled cultivation, harvesting, refinement, application, depletion and recovery/disposal each contribute cumulative effects. Atmospheric imbalance, persistent fictional compounds, thermal disruption, water and soil contamination, ecological selection and biological adaptation interact. Environmental protection genuinely works but its manufacture and operation may increase crystal demand and environmental pressures. Avoid spontaneous universal mutation; regionally variable stages and meaningful restoration remain. See [crystal science](crystal-science.md).
