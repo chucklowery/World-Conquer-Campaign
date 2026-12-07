@@ -27,3 +27,6 @@ Archive changing scientific assessments and genuine regulation/reform attempts; 
 
 ## Q109–111: mobility and humanitarian reporting
 Movement restrictions increasingly limit firsthand access, making decentralized correspondents essential. Documents cultural grievances, peaceful advocacy, political violence, institutional responses and civilian suffering; distinguishes evidence from faction classifications and does not endorse attacks. Investigates humanitarian violations and competing explanations. Q56 remains absolute: no interaction of any kind with either player Commander. See [social fragmentation](../world/social-and-institutional-fragmentation.md).
+
+## Q112–124: reporting the acceleration
+Follow 2026 discovery, 2027 prosperity, 2028 divergence, 2029 instability and ~2030 Brazil opening. Cover finite energy and lifecycle science, rapid AI acceleration, China/India energy substitution, fertilizer/food and farm impacts, financial losses and founding announcements. Recurring family and farmer stories demonstrate actual poverty, not simply dependency. Distinguish dated historical facts from fictional statistics; Q56 absolute. See [timeline](../world/timeline.md).

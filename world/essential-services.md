@@ -30,3 +30,6 @@ Earlier access-based service models do not imply general comfort. Middle and low
 
 ## Q109–111: proximity, protection and access
 Families outside protected territories may be unable to access nearby food, water, medical services or shelter due to mobility and residency restrictions. Political violence and institutional responses can intensify deprivation. Civilian protection and humanitarian relief remain meaningful regardless of institutional affiliation. See [social fragmentation](social-and-institutional-fragmentation.md).
+
+## Q119: agriculture and chemical supply disruptions
+Food insecurity combines fertilizer/chemical availability, ecological crop losses, agricultural displacement, weak household purchasing power and corporate acquisition. Alternatives (electrolysis-based ammonia, nutrient recycling, precision agriculture, protected farms and irrigation) genuinely help but can be expensive/proprietary. Water treatment and other chemical-intensive services may also experience disruptions. Track affordability and physical availability separately. See [industrial transition](industrial-and-financial-transition.md).

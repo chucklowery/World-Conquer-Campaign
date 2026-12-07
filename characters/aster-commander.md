@@ -12,3 +12,6 @@ Initially supports international enforcement and relief. Controversial domestic 
 
 ## Q109–111: security and military ethics
 Confronts legitimate local grievances, peaceful dissent, armed resistance and attacks on civilians as distinct phenomena. Genuine security threats and growing institutional restrictions create conflicts between public protection and civil liberty. Struggles to preserve conventional professional military ethics and civilian protections as international enforcement deteriorates. See [social fragmentation](../world/social-and-institutional-fragmentation.md).
+
+## Q123–124: formation of Aster
+Humanitarian logistics and stabilization cooperation develop into multinational joint security and unified military command around Brazil conflict (~2030); Aster Expedition formally emerges ~2030–31 under governing council. Original preserve-civilization purpose is sincere. Exact command appointment and founding scenes TBD. See [timeline](../world/timeline.md).

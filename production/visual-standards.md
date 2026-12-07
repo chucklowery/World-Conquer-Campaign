@@ -7,3 +7,6 @@ Use seven regional environmental stages as a qualitative visual matrix: recogniz
 
 ## Q109–111: contested territories
 Potential environments include overlapping jurisdictional markers, protected city boundaries, civilian settlements and humanitarian corridors. Cultural identities remain recognizable; avoid visual shorthand implying any ethnicity or local population is inherently violent. Prioritize civilian consequences and distinguish faction messaging from observed reality. Specific layouts, designs and mission mechanics remain draft. See [social fragmentation](../world/social-and-institutional-fragmentation.md).
+
+## Q112–120: industrial environments
+Cultivated crystal fields, controlled farms, solar/industrial facilities, harvesting, refining, advanced compute, abandoned production districts, ports and logistics hubs may convey lifecycle and regional differences. Energy-rich and resource-limited areas contrast; no naturally spreading alien formations. Maintain recognizable local cultures and material poverty amid advanced technology. Reference architecture is illustrative, crystal appearance and facility layouts TBD. See [crystal science](../world/crystal-science.md).

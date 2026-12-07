@@ -38,3 +38,6 @@ Formal rights and nationality can persist while practical protection declines. G
 
 ## Q109–111: overlapping jurisdictions and emergency powers
 National boundaries persist alongside corporate, environmental and faction jurisdictions. Residency and movement increasingly depend on authorization or affiliation; proximity does not ensure access. Local grievances, some armed resistance and terrorism fuel genuine public demand for security; overbroad permanent restrictions deepen grievances. Aster emphasizes collective security, Forge infrastructure and economic stability. Declining enforcement of humanitarian law does not eliminate obligations. See [social fragmentation](social-and-institutional-fragmentation.md).
+
+## Q121–124: financial authority and formal faction emergence
+Corporations acquire distressed assets and banks, finance governments and become their creditors. Corporate credits progress from commercial rewards to integrated payments, compensation, relief and monetary substitution. Aster pooled institutional currency and Forge industrial/service confidence; exact backing/rates TBD. Aster originates in multinational stabilization, Forge in reconstruction partnerships; formalization around 2030–31, not immediate sovereign status. See [timeline](timeline.md) and [industrial transition](industrial-and-financial-transition.md).

@@ -24,3 +24,6 @@ Personalized affordable instruction genuinely opens opportunities → public ins
 
 ## Production and continuity
 Preserve genuine early benefits, distinct faction motivations, ordinary people's agency and a single canonical timeline. Specific scenes and mission opportunities are proposals pending C2–C4 approvals and engine feasibility; never treat them as implemented. Q56: no direct or indirect interaction between journalist and player Commanders. See [Campaign Bible](../world/campaign-bible.md).
+
+## Q112–117: energy, compute and finite resources
+Conservation of energy: externally supplied energy stored and later converted with losses; storage is not primary generation. Specialized crystal processing yields advanced materials and dense compute, improved energy efficiency and AI-assisted scientific discovery. AI/crystal feedback accelerates progress; AI remains an amplifier, not an antagonist. Finite land, water, minerals, energy and logistics remain constraints; automation increases capacity but does not ensure output or household prosperity. Military adoption remains gradual, both Commanders human. See [crystal science](crystal-science.md) and [industrial transition](industrial-and-financial-transition.md).
