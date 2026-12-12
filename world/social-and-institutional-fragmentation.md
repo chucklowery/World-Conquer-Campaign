@@ -52,3 +52,6 @@ Established military conduct and civilian protections → jurisdictional uncerta
 
 ## Continuity
 Preserve genuine early benefits and credible alternatives; explain structural pressures without excusing individual responsibility. Single canonical timeline; regional and class variation. Q56 prohibits any interaction between journalist and either player Commander. Specific scene and gameplay proposals require approval and feasibility checks. See [Campaign Bible](../world/campaign-bible.md).
+
+## Q125–129: international fragmentation
+Preserve national and cultural identity while geopolitical affiliation changes; local populations are agents, not monolithic blocs. Legitimate reforms, negotiations and humanitarian partnerships precede Brazil's nationalization and confrontation. UN functional decline reflects incompatible interests, financing and capacity, not a single malicious actor. Regional conflicts have distinct causes, then converge into global warfare. See [geopolitics](geopolitical-fragmentation.md).

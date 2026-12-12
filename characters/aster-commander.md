@@ -15,3 +15,6 @@ Confronts legitimate local grievances, peaceful dissent, armed resistance and at
 
 ## Q123–124: formation of Aster
 Humanitarian logistics and stabilization cooperation develop into multinational joint security and unified military command around Brazil conflict (~2030); Aster Expedition formally emerges ~2030–31 under governing council. Original preserve-civilization purpose is sincere. Exact command appointment and founding scenes TBD. See [timeline](../world/timeline.md).
+
+## Q125–130: former partners and strategic restraint
+Early cooperation with the founder reflects longstanding friendship and complementary humanitarian capabilities. Initially regards him as honorable, but increasingly unilateral decisions conflict with institutional commitments. Brazil confrontation and unsuccessful reconciliation mark the break. Seeks UN institutional continuity and nuclear restraint, not global destruction. Exact discussions, command appointments and scenes TBD. See [geopolitics](../world/geopolitical-fragmentation.md).

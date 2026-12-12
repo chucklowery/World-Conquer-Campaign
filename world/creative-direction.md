@@ -14,3 +14,6 @@ Territorial control is not popular legitimacy. Cultural preservation and peacefu
 
 ## Q112–124: scientific and historical direction
 Use deliberately cultivated crystal, finite externally supplied energy, multi-stage industrial harm, AI-enabled innovation and persistent scarcity. The China/India fossil-fuel shock and Brazil fertilizer disruption demonstrate unintended international consequences; distinguish researched historical baselines from fiction. Opening montage moves from 2026 discovery to 2027 prosperity, 2028 divergence, 2029 instability and ~2030 playable Brazil conflict. Reserve more extreme developments for later arcs. Both factions arise from sincere humanitarian purposes; exact founding events TBD. See [timeline](timeline.md).
+
+## Q125–131: global narrative and visual pacing
+Do not equate factions with fixed East/West blocs, nationalities or ethnicities. Humanitarian partners become opponents through genuinely competing obligations; Brazil's escalation follows insufficient reforms and diplomacy, not incompetence. UN function gradually fragments; no sole author or declaration of WWIII. Distinct regional arcs share one timeline and human agency. Nuclear restraint contrasts with accumulated environmental harm. Opening is recognizable Earth with local damage; familiar locations recur across arcs. See [geopolitics](geopolitical-fragmentation.md).
