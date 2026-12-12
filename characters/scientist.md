@@ -22,3 +22,6 @@ Admits early errors, updates environmental models and warns of irreversible thre
 
 ## Q112–116: scientific development
 Open crystal cultivation and restoration precede discovery of finite external-energy storage and conversion. He studies cumulative lifecycle harm, ecological interactions, biological adaptation and remediation dependency, updating evidence and uncertainty. AI accelerates science but proprietary compute creates verification barriers. See [crystal science](../world/crystal-science.md).
+
+## Q128–131: coordination, strategic restraint and environmental evidence
+Advocates international scientific and environmental cooperation as UN resources and authority decline. Concerned by concurrent ecological and nuclear existential risks; neither implies inevitable catastrophe. Regional environmental evidence develops unevenly: early genuine restoration, localized industrial anomalies and rare severe transformations by the ~2030 opening, more extensive deterioration in later arcs. No specific speech, event or medical details approved. See [geopolitics](../world/geopolitical-fragmentation.md) and [geography](../world/geography.md).

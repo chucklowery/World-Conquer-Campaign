@@ -25,3 +25,18 @@ Potential later contextual layers include competing jurisdictions, restrictions 
 
 ## Q118–124: approved economic causes and approximate opening
 Q123 first playable Brazilian conflict approximately 2030 (refines earlier 2029–31 window). Q118 China and India fossil-fuel substitution affects traditional exporters; Q119 chemical and fertilizer production disruption, if alternative capacity lags, raises Brazilian farm costs, reduces yields/exports and fiscal/foreign exchange resources, increases food insecurity and debt, facilitates distressed acquisitions and proprietary dependency. Brazil's 2022 fertilizer plan is a dated historical anchor, not a future assumption; competent leadership attempts diversification and reform. Q121–122 financial distress and monetary substitution deepen concessions; economist's specific adoption decision TBD. Nationalization, corporate retaliation and intervention remain opening catalyst. Aster stabilization and Forge reconstruction develop into formal factions ~2030–31, exact founding order/events TBD. See [industrial transition](../world/industrial-and-financial-transition.md) and [timeline](../world/timeline.md).
+
+## Q125–131: approved escalation and opening conditions
+The emerging Aster and Forge organizations begin as genuine complementary humanitarian partners; Brazil becomes their major breaking point into direct military confrontation (Q126). Q127 establishes the following causal sequence, not fixed mission ordering:
+1. Economic deterioration: agriculture, jobs, export earnings and tax receipts decline.
+2. Domestic reforms: taxation, public assistance, investment and restructuring genuinely attempted.
+3. International negotiations: debt restructuring, emergency financing and humanitarian assistance.
+4. Conditional corporate financing: ownership, regulatory and territorial concessions.
+5. Political crisis: material poverty, demonstrations and opposition to corporate influence.
+6. Emergency nationalization of selected crystal and essential infrastructure after alternatives prove insufficient.
+7. Corporate retaliation through suspended investment, restricted proprietary services, and economic/legal remedies.
+8. Worsening humanitarian emergency.
+9. Competing interventions: Aster coordinated stabilization, Forge alternative reconstruction.
+10. Armed confrontation under increasingly fragmented domestic authority.
+
+Physical assets, land and raw crystal do not automatically confer proprietary refinement, equipment, software, AI, conversion, distribution, capital or expertise. Forge offers an alternative ecosystem. The economist remains competent, ideologically independent and reluctantly aligns only to avert total collapse. Both player Commanders initially believe in legitimate objectives; contradictions unfold through briefings and recorded news. Q131: approximately 2030 Brazil remains recognizable, with localized industrial damage and rare severe transformations, not a globally post-apocalyptic landscape. Exact sites, measures, incidents, mission mechanics and outcomes TBD. See [geopolitics](../world/geopolitical-fragmentation.md) and [geography](../world/geography.md).

@@ -16,3 +16,6 @@ Confronts mobility restrictions within Brazil and competing jurisdictions that u
 
 ## Q118–124: sectoral and monetary crisis
 Explains fictional China/India fossil-fuel substitution and exporter losses, fertilizer/chemical supply shocks, Brazilian agricultural costs and export/foreign exchange/fiscal distress; competent leadership pursues alternatives. International credit and household wealth deteriorate. Attempts to preserve national currency, possible painful acceptance of Forge monetary system remains proposed. Ideological independence and reluctant Forge alignment remain canon. See [industrial transition](../world/industrial-and-financial-transition.md).
+
+## Q125–131: national sovereignty and escalation
+Brazil's political alignment is dynamic; eventual reluctant Forge affiliation is not ideological conversion. She advocates genuine domestic reforms, debt restructuring and international assistance before emergency nationalization. Physical assets alone do not secure proprietary technology or capital. Corporate retaliation and humanitarian distress make the alternative Forge ecosystem increasingly important. UN practical paralysis complicates her efforts. Preserve intellectual competence and Brazilian agency; exact office, decisions, dates and scenes TBD. See [Brazil escalation](../campaigns/brazil-opening-conflict.md).
