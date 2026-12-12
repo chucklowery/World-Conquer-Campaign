@@ -25,3 +25,6 @@ Possible recurring stories: families unable to reach nearby protected services, 
 
 ## Q117–122: household and agricultural consequences
 Proposed recurring Brazilian farming family experiences fertilizer price/availability stress, ecological and automation pressures, debt and corporate dependency; journalist's parents' retirement assets and savings erode despite prudent choices. Other stories show displaced fossil-fuel workers, logistics and traditional manufacturing workers, conditional credit/currency access. No specific outcomes or identities fixed. See [industrial transition](../world/industrial-and-financial-transition.md).
+
+## Q125–131: regional identity and familiar places
+Recurring civilians retain cultural and national identities even as political allegiances, effective territorial control and access change. Brazil's opening is recognizable: familiar farms, neighborhoods, forests and industrial communities face uneven material hardship and localized environmental damage. Revisiting these places across later arcs reveals cumulative consequences. Future regional arcs introduce distinct local characters and grievances, not interchangeable populations. Specific families, locations and outcomes remain proposals. See [geography](../world/geography.md).

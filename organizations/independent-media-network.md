@@ -9,3 +9,6 @@ Independent correspondents preserve recordings, source context and evidence whil
 
 ## Q109–111: reporting across fragmented jurisdictions
 Correspondents increasingly sustain reporting where the journalist cannot travel. Preserve independent evidence of cultural grievances, political violence, institutional restrictions and civilian harm; distinguish documented facts from competing claims. Q56 bars all interaction with either player Commander. See [social fragmentation](../world/social-and-institutional-fragmentation.md).
+
+## Q125–131: interwoven regional coverage
+The network connects distinct regional crises through independently verified broadcasts and archival evidence while preserving local perspectives. Document genuine partnership and institutional decline, UN proceedings, Brazilian negotiations and changing conditions in familiar locations. One underlying chronology; no contact between the journalist and either player Commander. See [geopolitics](../world/geopolitical-fragmentation.md).
