@@ -388,6 +388,21 @@
         "POL-001",
         "CHR-008"
       ]
+    },
+    {
+      "id": "POL-003",
+      "type": "world-model",
+      "path": "world/geopolitical-fragmentation.md",
+      "status": "Draft",
+      "references": [
+        "POL-001",
+        "POL-002",
+        "ECO-003",
+        "FAC-AST",
+        "FAC-FRG",
+        "ENV-001",
+        "CHR-008"
+      ]
     }
   ]
 }
