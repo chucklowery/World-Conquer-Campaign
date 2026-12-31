@@ -20,7 +20,9 @@
       "type": "character",
       "path": "characters/scientist.md",
       "status": "Draft",
-      "references": []
+      "references": [
+        "CHR-004"
+      ]
     },
     {
       "id": "CHR-002",
@@ -41,7 +43,11 @@
       "type": "character",
       "path": "characters/journalist.md",
       "status": "Draft",
-      "references": []
+      "references": [
+        "CHR-001",
+        "CHR-008",
+        "ORG-004"
+      ]
     },
     {
       "id": "CHR-005",
@@ -69,7 +75,9 @@
       "type": "character",
       "path": "characters/brazil-economist.md",
       "status": "Draft",
-      "references": []
+      "references": [
+        "CHR-004"
+      ]
     },
     {
       "id": "CHR-009",
