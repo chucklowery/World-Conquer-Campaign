@@ -19,3 +19,6 @@ Explains fictional China/India fossil-fuel substitution and exporter losses, fer
 
 ## Q125–131: national sovereignty and escalation
 Brazil's political alignment is dynamic; eventual reluctant Forge affiliation is not ideological conversion. She advocates genuine domestic reforms, debt restructuring and international assistance before emergency nationalization. Physical assets alone do not secure proprietary technology or capital. Corporate retaliation and humanitarian distress make the alternative Forge ecosystem increasingly important. UN practical paralysis complicates her efforts. Preserve intellectual competence and Brazilian agency; exact office, decisions, dates and scenes TBD. See [Brazil escalation](../campaigns/brazil-opening-conflict.md).
+
+## C2-Q006, Q013: university and mentor history
+CHR-008 was CHR-004's professor during her 2007–2011 University of São Paulo journalism studies and strong economics grounding; becomes mentor and close friend. Exact course, meetings and subsequent chronology TBD. Preserve the distinction between the economist's reluctant political alliance for Brazil and the journalist's later individual, non-ideological alignment; neither erases critical scrutiny. See [journalist](journalist.md) and [C2 Q&A](../decisions/C2-character-development-qa.md).
